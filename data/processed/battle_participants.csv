@@ -1,0 +1,499 @@
+battle_id,event_id,battle_number,stage,stage_order,modality,score,is_final,participant_slot,mc_name,side,is_win,is_loss,result,is_champion,is_twolala_win,is_2x1_win,event_date,event_order
+BDG-083-B01,BDG-083,1,first_stage,1,individual,2x0,False,side_a_1,Pajé,A,True,False,win,False,True,False,2026-01-16,1
+BDG-083-B01,BDG-083,1,first_stage,1,individual,2x0,False,side_b_1,Jeizon,B,False,True,loss,False,False,False,2026-01-16,1
+BDG-083-B02,BDG-083,2,first_stage,1,individual,2x0,False,side_a_1,Jason,A,True,False,win,False,True,False,2026-01-16,1
+BDG-083-B02,BDG-083,2,first_stage,1,individual,2x0,False,side_b_1,Anajo,B,False,True,loss,False,False,False,2026-01-16,1
+BDG-083-B03,BDG-083,3,first_stage,1,individual,2x1,False,side_a_1,Purga,A,False,True,loss,False,False,False,2026-01-16,1
+BDG-083-B03,BDG-083,3,first_stage,1,individual,2x1,False,side_b_1,Kenai,B,True,False,win,False,False,True,2026-01-16,1
+BDG-083-B04,BDG-083,4,first_stage,1,individual,2x0,False,side_a_1,Yamazaki,A,False,True,loss,False,False,False,2026-01-16,1
+BDG-083-B04,BDG-083,4,first_stage,1,individual,2x0,False,side_b_1,Ton,B,True,False,win,False,True,False,2026-01-16,1
+BDG-083-B05,BDG-083,5,first_stage,1,individual,2x1,False,side_a_1,Jovem RC,A,True,False,win,False,False,True,2026-01-16,1
+BDG-083-B05,BDG-083,5,first_stage,1,individual,2x1,False,side_b_1,Dedeh,B,False,True,loss,False,False,False,2026-01-16,1
+BDG-083-B06,BDG-083,6,first_stage,1,individual,2x1,False,side_a_1,Killa,A,False,True,loss,False,False,False,2026-01-16,1
+BDG-083-B06,BDG-083,6,first_stage,1,individual,2x1,False,side_b_1,Koda,B,True,False,win,False,False,True,2026-01-16,1
+BDG-083-B07,BDG-083,7,first_stage,1,individual,2x0,False,side_a_1,Drax,A,True,False,win,False,True,False,2026-01-16,1
+BDG-083-B07,BDG-083,7,first_stage,1,individual,2x0,False,side_b_1,Moreno,B,False,True,loss,False,False,False,2026-01-16,1
+BDG-083-B08,BDG-083,8,first_stage,1,individual,2x1,False,side_a_1,Nandinho,A,True,False,win,False,False,True,2026-01-16,1
+BDG-083-B08,BDG-083,8,first_stage,1,individual,2x1,False,side_b_1,Lety,B,False,True,loss,False,False,False,2026-01-16,1
+BDG-083-B09,BDG-083,9,second_stage,2,individual,2x0,False,side_a_1,Pajé,A,False,True,loss,False,False,False,2026-01-16,1
+BDG-083-B09,BDG-083,9,second_stage,2,individual,2x0,False,side_b_1,Jason,B,True,False,win,False,True,False,2026-01-16,1
+BDG-083-B10,BDG-083,10,second_stage,2,individual,2x1,False,side_a_1,Ton,A,True,False,win,False,False,True,2026-01-16,1
+BDG-083-B10,BDG-083,10,second_stage,2,individual,2x1,False,side_b_1,Kenai,B,False,True,loss,False,False,False,2026-01-16,1
+BDG-083-B11,BDG-083,11,second_stage,2,individual,2x0,False,side_a_1,Jovem RC,A,False,True,loss,False,False,False,2026-01-16,1
+BDG-083-B11,BDG-083,11,second_stage,2,individual,2x0,False,side_b_1,Koda,B,True,False,win,False,True,False,2026-01-16,1
+BDG-083-B12,BDG-083,12,second_stage,2,individual,2x1,False,side_a_1,Drax,A,True,False,win,False,False,True,2026-01-16,1
+BDG-083-B12,BDG-083,12,second_stage,2,individual,2x1,False,side_b_1,Nandinho,B,False,True,loss,False,False,False,2026-01-16,1
+BDG-083-B13,BDG-083,13,semifinal,3,individual,2x1,False,side_a_1,Ton,A,False,True,loss,False,False,False,2026-01-16,1
+BDG-083-B13,BDG-083,13,semifinal,3,individual,2x1,False,side_b_1,Jason,B,True,False,win,False,False,True,2026-01-16,1
+BDG-083-B14,BDG-083,14,semifinal,3,individual,2x1,False,side_a_1,Drax,A,True,False,win,False,False,True,2026-01-16,1
+BDG-083-B14,BDG-083,14,semifinal,3,individual,2x1,False,side_b_1,Koda,B,False,True,loss,False,False,False,2026-01-16,1
+BDG-083-B15,BDG-083,15,final,4,individual,2x0,True,side_a_1,Jason,A,True,False,win,True,True,False,2026-01-16,1
+BDG-083-B15,BDG-083,15,final,4,individual,2x0,True,side_b_1,Drax,B,False,True,loss,False,False,False,2026-01-16,1
+BDG-084-B01,BDG-084,1,first_stage,1,individual,2x0,False,side_a_1,Pajé,A,True,False,win,False,True,False,2026-02-28,2
+BDG-084-B01,BDG-084,1,first_stage,1,individual,2x0,False,side_b_1,Yamazaki,B,False,True,loss,False,False,False,2026-02-28,2
+BDG-084-B02,BDG-084,2,first_stage,1,individual,2x0,False,side_a_1,Jovem RC,A,True,False,win,False,True,False,2026-02-28,2
+BDG-084-B02,BDG-084,2,first_stage,1,individual,2x0,False,side_b_1,Anajo,B,False,True,loss,False,False,False,2026-02-28,2
+BDG-084-B03,BDG-084,3,first_stage,1,individual,2x1,False,side_a_1,Freelype,A,True,False,win,False,False,True,2026-02-28,2
+BDG-084-B03,BDG-084,3,first_stage,1,individual,2x1,False,side_b_1,2N do 18,B,False,True,loss,False,False,False,2026-02-28,2
+BDG-084-B04,BDG-084,4,first_stage,1,individual,2x0,False,side_a_1,Edi Cloto,A,True,False,win,False,True,False,2026-02-28,2
+BDG-084-B04,BDG-084,4,first_stage,1,individual,2x0,False,side_b_1,Jeizon,B,False,True,loss,False,False,False,2026-02-28,2
+BDG-084-B05,BDG-084,5,semifinal,3,individual,2x0,False,side_a_1,Pajé,A,False,True,loss,False,False,False,2026-02-28,2
+BDG-084-B05,BDG-084,5,semifinal,3,individual,2x0,False,side_b_1,Jovem RC,B,True,False,win,False,True,False,2026-02-28,2
+BDG-084-B06,BDG-084,6,semifinal,3,individual,2x0,False,side_a_1,Edi Cloto,A,True,False,win,False,True,False,2026-02-28,2
+BDG-084-B06,BDG-084,6,semifinal,3,individual,2x0,False,side_b_1,Freelype,B,False,True,loss,False,False,False,2026-02-28,2
+BDG-084-B07,BDG-084,7,final,4,individual,2x1,True,side_a_1,Edi Cloto,A,True,False,win,True,False,True,2026-02-28,2
+BDG-084-B07,BDG-084,7,final,4,individual,2x1,True,side_b_1,Jovem RC,B,False,True,loss,False,False,False,2026-02-28,2
+BDG-085-B01,BDG-085,1,first_stage,1,individual,2x1,False,side_a_1,Drax,A,True,False,win,False,False,True,2026-03-14,3
+BDG-085-B01,BDG-085,1,first_stage,1,individual,2x1,False,side_b_1,Freelype,B,False,True,loss,False,False,False,2026-03-14,3
+BDG-085-B02,BDG-085,2,first_stage,1,individual,2x0,False,side_a_1,Shogun,A,False,True,loss,False,False,False,2026-03-14,3
+BDG-085-B02,BDG-085,2,first_stage,1,individual,2x0,False,side_b_1,Moreno,B,True,False,win,False,True,False,2026-03-14,3
+BDG-085-B03,BDG-085,3,first_stage,1,individual,2x1,False,side_a_1,Jeizon,A,False,True,loss,False,False,False,2026-03-14,3
+BDG-085-B03,BDG-085,3,first_stage,1,individual,2x1,False,side_b_1,Sallomão,B,True,False,win,False,False,True,2026-03-14,3
+BDG-085-B04,BDG-085,4,first_stage,1,individual,2x1,False,side_a_1,Nandinho,A,False,True,loss,False,False,False,2026-03-14,3
+BDG-085-B04,BDG-085,4,first_stage,1,individual,2x1,False,side_b_1,Kyne,B,True,False,win,False,False,True,2026-03-14,3
+BDG-085-B05,BDG-085,5,second_stage,2,individual,2x0,False,side_a_1,Jovem RC,A,False,True,loss,False,False,False,2026-03-14,3
+BDG-085-B05,BDG-085,5,second_stage,2,individual,2x0,False,side_b_1,Moreno,B,True,False,win,False,True,False,2026-03-14,3
+BDG-085-B06,BDG-085,6,second_stage,2,individual,2x1,False,side_a_1,Yamazaki,A,True,False,win,False,False,True,2026-03-14,3
+BDG-085-B06,BDG-085,6,second_stage,2,individual,2x1,False,side_b_1,Drax,B,False,True,loss,False,False,False,2026-03-14,3
+BDG-085-B07,BDG-085,7,second_stage,2,individual,2x0,False,side_a_1,Pajé,A,False,True,loss,False,False,False,2026-03-14,3
+BDG-085-B07,BDG-085,7,second_stage,2,individual,2x0,False,side_b_1,Sallomão,B,True,False,win,False,True,False,2026-03-14,3
+BDG-085-B08,BDG-085,8,second_stage,2,individual,2x0,False,side_a_1,Lety,A,True,False,win,False,True,False,2026-03-14,3
+BDG-085-B08,BDG-085,8,second_stage,2,individual,2x0,False,side_b_1,Kyne,B,False,True,loss,False,False,False,2026-03-14,3
+BDG-085-B09,BDG-085,9,semifinal,3,individual,2x0,False,side_a_1,Moreno,A,False,True,loss,False,False,False,2026-03-14,3
+BDG-085-B09,BDG-085,9,semifinal,3,individual,2x0,False,side_b_1,Yamazaki,B,True,False,win,False,True,False,2026-03-14,3
+BDG-085-B10,BDG-085,10,semifinal,3,individual,2x1,False,side_a_1,Lety,A,True,False,win,False,False,True,2026-03-14,3
+BDG-085-B10,BDG-085,10,semifinal,3,individual,2x1,False,side_b_1,Sallomão,B,False,True,loss,False,False,False,2026-03-14,3
+BDG-085-B11,BDG-085,11,final,4,individual,2x0,True,side_a_1,Lety,A,True,False,win,True,True,False,2026-03-14,3
+BDG-085-B11,BDG-085,11,final,4,individual,2x0,True,side_b_1,Yamazaki,B,False,True,loss,False,False,False,2026-03-14,3
+BDG-086-B01,BDG-086,1,first_stage,1,individual,2x1,False,side_a_1,Yamazaki,A,True,False,win,False,False,True,2026-03-27,4
+BDG-086-B01,BDG-086,1,first_stage,1,individual,2x1,False,side_b_1,Ton,B,False,True,loss,False,False,False,2026-03-27,4
+BDG-086-B02,BDG-086,2,first_stage,1,individual,2x0,False,side_a_1,Jeizon,A,False,True,loss,False,False,False,2026-03-27,4
+BDG-086-B02,BDG-086,2,first_stage,1,individual,2x0,False,side_b_1,Lety,B,True,False,win,False,True,False,2026-03-27,4
+BDG-086-B03,BDG-086,3,first_stage,1,individual,2x0,False,side_a_1,Dedeh,A,True,False,win,False,True,False,2026-03-27,4
+BDG-086-B03,BDG-086,3,first_stage,1,individual,2x0,False,side_b_1,Buda,B,False,True,loss,False,False,False,2026-03-27,4
+BDG-086-B04,BDG-086,4,first_stage,1,individual,2x0,False,side_a_1,Nandinho,A,True,False,win,False,True,False,2026-03-27,4
+BDG-086-B04,BDG-086,4,first_stage,1,individual,2x0,False,side_b_1,PRD,B,False,True,loss,False,False,False,2026-03-27,4
+BDG-086-B05,BDG-086,5,first_stage,1,individual,2x0,False,side_a_1,Sallomão,A,False,True,loss,False,False,False,2026-03-27,4
+BDG-086-B05,BDG-086,5,first_stage,1,individual,2x0,False,side_b_1,Jovem RC,B,True,False,win,False,True,False,2026-03-27,4
+BDG-086-B06,BDG-086,6,first_stage,1,individual,2x1,False,side_a_1,Drax,A,True,False,win,False,False,True,2026-03-27,4
+BDG-086-B06,BDG-086,6,first_stage,1,individual,2x1,False,side_b_1,Anajo,B,False,True,loss,False,False,False,2026-03-27,4
+BDG-086-B07,BDG-086,7,first_stage,1,individual,2x0,False,side_a_1,Ninja,A,True,False,win,False,True,False,2026-03-27,4
+BDG-086-B07,BDG-086,7,first_stage,1,individual,2x0,False,side_b_1,Freelype,B,False,True,loss,False,False,False,2026-03-27,4
+BDG-086-B08,BDG-086,8,first_stage,1,individual,2x0,False,side_a_1,Kyne,A,False,True,loss,False,False,False,2026-03-27,4
+BDG-086-B08,BDG-086,8,first_stage,1,individual,2x0,False,side_b_1,Leozin,B,True,False,win,False,True,False,2026-03-27,4
+BDG-086-B09,BDG-086,9,second_stage,2,individual,2x1,False,side_a_1,Lety,A,True,False,win,False,False,True,2026-03-27,4
+BDG-086-B09,BDG-086,9,second_stage,2,individual,2x1,False,side_b_1,Yamazaki,B,False,True,loss,False,False,False,2026-03-27,4
+BDG-086-B10,BDG-086,10,second_stage,2,individual,2x1,False,side_a_1,Dedeh,A,False,True,loss,False,False,False,2026-03-27,4
+BDG-086-B10,BDG-086,10,second_stage,2,individual,2x1,False,side_b_1,Nandinho,B,True,False,win,False,False,True,2026-03-27,4
+BDG-086-B11,BDG-086,11,second_stage,2,individual,2x0,False,side_a_1,Drax,A,True,False,win,False,True,False,2026-03-27,4
+BDG-086-B11,BDG-086,11,second_stage,2,individual,2x0,False,side_b_1,Jovem RC,B,False,True,loss,False,False,False,2026-03-27,4
+BDG-086-B12,BDG-086,12,second_stage,2,individual,2x1,False,side_a_1,Ninja,A,True,False,win,False,False,True,2026-03-27,4
+BDG-086-B12,BDG-086,12,second_stage,2,individual,2x1,False,side_b_1,Leozin,B,False,True,loss,False,False,False,2026-03-27,4
+BDG-086-B13,BDG-086,13,semifinal,3,individual,2x1,False,side_a_1,Lety,A,True,False,win,False,False,True,2026-03-27,4
+BDG-086-B13,BDG-086,13,semifinal,3,individual,2x1,False,side_b_1,Nandinho,B,False,True,loss,False,False,False,2026-03-27,4
+BDG-086-B14,BDG-086,14,semifinal,3,individual,2x1,False,side_a_1,Ninja,A,False,True,loss,False,False,False,2026-03-27,4
+BDG-086-B14,BDG-086,14,semifinal,3,individual,2x1,False,side_b_1,Drax,B,True,False,win,False,False,True,2026-03-27,4
+BDG-086-B15,BDG-086,15,final,4,individual,2x1,True,side_a_1,Lety,A,False,True,loss,False,False,False,2026-03-27,4
+BDG-086-B15,BDG-086,15,final,4,individual,2x1,True,side_b_1,Drax,B,True,False,win,True,False,True,2026-03-27,4
+BDG-087-B01,BDG-087,1,first_stage,1,individual,2x0,False,side_a_1,Yamazaki,A,True,False,win,False,True,False,2026-04-11,5
+BDG-087-B01,BDG-087,1,first_stage,1,individual,2x0,False,side_b_1,Shogun,B,False,True,loss,False,False,False,2026-04-11,5
+BDG-087-B02,BDG-087,2,first_stage,1,individual,2x1,False,side_a_1,Freelype,A,False,True,loss,False,False,False,2026-04-11,5
+BDG-087-B02,BDG-087,2,first_stage,1,individual,2x1,False,side_b_1,Eazy,B,True,False,win,False,False,True,2026-04-11,5
+BDG-087-B03,BDG-087,3,first_stage,1,individual,2x0,False,side_a_1,Saga,A,True,False,win,False,True,False,2026-04-11,5
+BDG-087-B03,BDG-087,3,first_stage,1,individual,2x0,False,side_b_1,Jovem RC,B,False,True,loss,False,False,False,2026-04-11,5
+BDG-087-B04,BDG-087,4,first_stage,1,individual,2x0,False,side_a_1,Lety,A,True,False,win,False,True,False,2026-04-11,5
+BDG-087-B04,BDG-087,4,first_stage,1,individual,2x0,False,side_b_1,Pajé,B,False,True,loss,False,False,False,2026-04-11,5
+BDG-087-B05,BDG-087,5,first_stage,1,individual,2x0,False,side_a_1,Sallomão,A,False,True,loss,False,False,False,2026-04-11,5
+BDG-087-B05,BDG-087,5,first_stage,1,individual,2x0,False,side_b_1,Edi Cloto,B,True,False,win,False,True,False,2026-04-11,5
+BDG-087-B06,BDG-087,6,first_stage,1,individual,2x0,False,side_a_1,Koda,A,True,False,win,False,True,False,2026-04-11,5
+BDG-087-B06,BDG-087,6,first_stage,1,individual,2x0,False,side_b_1,PRD,B,False,True,loss,False,False,False,2026-04-11,5
+BDG-087-B07,BDG-087,7,first_stage,1,individual,2x0,False,side_a_1,Jeizon,A,False,True,loss,False,False,False,2026-04-11,5
+BDG-087-B07,BDG-087,7,first_stage,1,individual,2x0,False,side_b_1,Nandinho,B,True,False,win,False,True,False,2026-04-11,5
+BDG-087-B08,BDG-087,8,first_stage,1,individual,2x1,False,side_a_1,Drax,A,True,False,win,False,False,True,2026-04-11,5
+BDG-087-B08,BDG-087,8,first_stage,1,individual,2x1,False,side_b_1,Tempestade,B,False,True,loss,False,False,False,2026-04-11,5
+BDG-087-B09,BDG-087,9,second_stage,2,individual,2x1,False,side_a_1,Eazy,A,False,True,loss,False,False,False,2026-04-11,5
+BDG-087-B09,BDG-087,9,second_stage,2,individual,2x1,False,side_b_1,Yamazaki,B,True,False,win,False,False,True,2026-04-11,5
+BDG-087-B10,BDG-087,10,second_stage,2,individual,2x0,False,side_a_1,Lety,A,False,True,loss,False,False,False,2026-04-11,5
+BDG-087-B10,BDG-087,10,second_stage,2,individual,2x0,False,side_b_1,Saga,B,True,False,win,False,True,False,2026-04-11,5
+BDG-087-B11,BDG-087,11,second_stage,2,individual,2x1,False,side_a_1,Drax,A,False,True,loss,False,False,False,2026-04-11,5
+BDG-087-B11,BDG-087,11,second_stage,2,individual,2x1,False,side_b_1,Nandinho,B,True,False,win,False,False,True,2026-04-11,5
+BDG-087-B12,BDG-087,12,second_stage,2,individual,2x1,False,side_a_1,Koda,A,False,True,loss,False,False,False,2026-04-11,5
+BDG-087-B12,BDG-087,12,second_stage,2,individual,2x1,False,side_b_1,Edi Cloto,B,True,False,win,False,False,True,2026-04-11,5
+BDG-087-B13,BDG-087,13,semifinal,3,individual,2x0,False,side_a_1,Saga,A,True,False,win,False,True,False,2026-04-11,5
+BDG-087-B13,BDG-087,13,semifinal,3,individual,2x0,False,side_b_1,Yamazaki,B,False,True,loss,False,False,False,2026-04-11,5
+BDG-087-B14,BDG-087,14,semifinal,3,individual,2x0,False,side_a_1,Nandinho,A,True,False,win,False,True,False,2026-04-11,5
+BDG-087-B14,BDG-087,14,semifinal,3,individual,2x0,False,side_b_1,Edi Cloto,B,False,True,loss,False,False,False,2026-04-11,5
+BDG-087-B15,BDG-087,15,final,4,individual,2x1,True,side_a_1,Saga,A,True,False,win,True,False,True,2026-04-11,5
+BDG-087-B15,BDG-087,15,final,4,individual,2x1,True,side_b_1,Nandinho,B,False,True,loss,False,False,False,2026-04-11,5
+BDG-088-B01,BDG-088,1,first_stage,1,individual,2x0,False,side_a_1,Yamazaki,A,True,False,win,False,True,False,2026-04-25,6
+BDG-088-B01,BDG-088,1,first_stage,1,individual,2x0,False,side_b_1,Shogun,B,False,True,loss,False,False,False,2026-04-25,6
+BDG-088-B02,BDG-088,2,first_stage,1,individual,2x0,False,side_a_1,Jeizon,A,False,True,loss,False,False,False,2026-04-25,6
+BDG-088-B02,BDG-088,2,first_stage,1,individual,2x0,False,side_b_1,Saga,B,True,False,win,False,True,False,2026-04-25,6
+BDG-088-B03,BDG-088,3,first_stage,1,individual,2x0,False,side_a_1,Kyne,A,True,False,win,False,True,False,2026-04-25,6
+BDG-088-B03,BDG-088,3,first_stage,1,individual,2x0,False,side_b_1,Pajé,B,False,True,loss,False,False,False,2026-04-25,6
+BDG-088-B04,BDG-088,4,first_stage,1,individual,2x0,False,side_a_1,Tempestade,A,True,False,win,False,True,False,2026-04-25,6
+BDG-088-B04,BDG-088,4,first_stage,1,individual,2x0,False,side_b_1,Anajo,B,False,True,loss,False,False,False,2026-04-25,6
+BDG-088-B05,BDG-088,5,second_stage,2,individual,2x0,False,side_a_1,Drax,A,True,False,win,False,True,False,2026-04-25,6
+BDG-088-B05,BDG-088,5,second_stage,2,individual,2x0,False,side_b_1,Yamazaki,B,False,True,loss,False,False,False,2026-04-25,6
+BDG-088-B06,BDG-088,6,second_stage,2,individual,2x0,False,side_a_1,Nandinho,A,True,False,win,False,True,False,2026-04-25,6
+BDG-088-B06,BDG-088,6,second_stage,2,individual,2x0,False,side_b_1,Saga,B,False,True,loss,False,False,False,2026-04-25,6
+BDG-088-B07,BDG-088,7,second_stage,2,individual,2x1,False,side_a_1,Edi Cloto,A,True,False,win,False,False,True,2026-04-25,6
+BDG-088-B07,BDG-088,7,second_stage,2,individual,2x1,False,side_b_1,Kyne,B,False,True,loss,False,False,False,2026-04-25,6
+BDG-088-B08,BDG-088,8,second_stage,2,individual,2x0,False,side_a_1,Jovem RC,A,True,False,win,False,True,False,2026-04-25,6
+BDG-088-B08,BDG-088,8,second_stage,2,individual,2x0,False,side_b_1,Tempestade,B,False,True,loss,False,False,False,2026-04-25,6
+BDG-088-B09,BDG-088,9,semifinal,3,individual,2x1,False,side_a_1,Drax,A,False,True,loss,False,False,False,2026-04-25,6
+BDG-088-B09,BDG-088,9,semifinal,3,individual,2x1,False,side_b_1,Nandinho,B,True,False,win,False,False,True,2026-04-25,6
+BDG-088-B10,BDG-088,10,semifinal,3,individual,2x1,False,side_a_1,Edi Cloto,A,True,False,win,False,False,True,2026-04-25,6
+BDG-088-B10,BDG-088,10,semifinal,3,individual,2x1,False,side_b_1,Jovem RC,B,False,True,loss,False,False,False,2026-04-25,6
+BDG-088-B11,BDG-088,11,final,4,individual,2x1,True,side_a_1,Nandinho,A,False,True,loss,False,False,False,2026-04-25,6
+BDG-088-B11,BDG-088,11,final,4,individual,2x1,True,side_b_1,Edi Cloto,B,True,False,win,True,False,True,2026-04-25,6
+BDG-089-B01,BDG-089,1,first_stage,1,duo,2x1,False,side_a_1,Anajo,A,False,True,loss,False,False,False,2026-05-09,7
+BDG-089-B01,BDG-089,1,first_stage,1,duo,2x1,False,side_a_2,Edi Cloto,A,False,True,loss,False,False,False,2026-05-09,7
+BDG-089-B01,BDG-089,1,first_stage,1,duo,2x1,False,side_b_1,Drax,B,True,False,win,False,False,True,2026-05-09,7
+BDG-089-B01,BDG-089,1,first_stage,1,duo,2x1,False,side_b_2,Nandinho,B,True,False,win,False,False,True,2026-05-09,7
+BDG-089-B02,BDG-089,2,semifinal,3,duo,2x0,False,side_a_1,Jotaka,A,True,False,win,False,True,False,2026-05-09,7
+BDG-089-B02,BDG-089,2,semifinal,3,duo,2x0,False,side_a_2,Rick,A,True,False,win,False,True,False,2026-05-09,7
+BDG-089-B02,BDG-089,2,semifinal,3,duo,2x0,False,side_b_1,Pajé,B,False,True,loss,False,False,False,2026-05-09,7
+BDG-089-B02,BDG-089,2,semifinal,3,duo,2x0,False,side_b_2,Jeizon,B,False,True,loss,False,False,False,2026-05-09,7
+BDG-089-B03,BDG-089,3,semifinal,3,duo,2x0,False,side_a_1,Yamazaki,A,False,True,loss,False,False,False,2026-05-09,7
+BDG-089-B03,BDG-089,3,semifinal,3,duo,2x0,False,side_a_2,Jovem RC,A,False,True,loss,False,False,False,2026-05-09,7
+BDG-089-B03,BDG-089,3,semifinal,3,duo,2x0,False,side_b_1,Drax,B,True,False,win,False,True,False,2026-05-09,7
+BDG-089-B03,BDG-089,3,semifinal,3,duo,2x0,False,side_b_2,Nandinho,B,True,False,win,False,True,False,2026-05-09,7
+BDG-089-B04,BDG-089,4,final,4,duo,2x1,True,side_a_1,Jotaka,A,False,True,loss,False,False,False,2026-05-09,7
+BDG-089-B04,BDG-089,4,final,4,duo,2x1,True,side_a_2,Rick,A,False,True,loss,False,False,False,2026-05-09,7
+BDG-089-B04,BDG-089,4,final,4,duo,2x1,True,side_b_1,Drax,B,True,False,win,True,False,True,2026-05-09,7
+BDG-089-B04,BDG-089,4,final,4,duo,2x1,True,side_b_2,Nandinho,B,True,False,win,True,False,True,2026-05-09,7
+BDG-090-B01,BDG-090,1,first_stage,1,individual,2x0,False,side_a_1,Yamazaki,A,False,True,loss,False,False,False,2026-05-23,8
+BDG-090-B01,BDG-090,1,first_stage,1,individual,2x0,False,side_b_1,Anajo,B,True,False,win,False,True,False,2026-05-23,8
+BDG-090-B02,BDG-090,2,first_stage,1,individual,2x0,False,side_a_1,Nandinho,A,True,False,win,False,True,False,2026-05-23,8
+BDG-090-B02,BDG-090,2,first_stage,1,individual,2x0,False,side_b_1,Jeizon,B,False,True,loss,False,False,False,2026-05-23,8
+BDG-090-B03,BDG-090,3,first_stage,1,individual,2x0,False,side_a_1,Edi Cloto,A,True,False,win,False,True,False,2026-05-23,8
+BDG-090-B03,BDG-090,3,first_stage,1,individual,2x0,False,side_b_1,Sallomão,B,False,True,loss,False,False,False,2026-05-23,8
+BDG-090-B04,BDG-090,4,first_stage,1,individual,2x0,False,side_a_1,Drax,A,False,True,loss,False,False,False,2026-05-23,8
+BDG-090-B04,BDG-090,4,first_stage,1,individual,2x0,False,side_b_1,Jovem RC,B,True,False,win,False,True,False,2026-05-23,8
+BDG-090-B05,BDG-090,5,semifinal,3,individual,2x0,False,side_a_1,Nandinho,A,True,False,win,False,True,False,2026-05-23,8
+BDG-090-B05,BDG-090,5,semifinal,3,individual,2x0,False,side_b_1,Anajo,B,False,True,loss,False,False,False,2026-05-23,8
+BDG-090-B06,BDG-090,6,semifinal,3,individual,2x1,False,side_a_1,Edi Cloto,A,False,True,loss,False,False,False,2026-05-23,8
+BDG-090-B06,BDG-090,6,semifinal,3,individual,2x1,False,side_b_1,Jovem RC,B,True,False,win,False,False,True,2026-05-23,8
+BDG-090-B07,BDG-090,7,final,4,individual,2x1,True,side_a_1,Nandinho,A,True,False,win,True,False,True,2026-05-23,8
+BDG-090-B07,BDG-090,7,final,4,individual,2x1,True,side_b_1,Jovem RC,B,False,True,loss,False,False,False,2026-05-23,8
+BDG-091-B01,BDG-091,1,first_stage,1,individual,2x0,False,side_a_1,Skol,A,False,True,loss,False,False,False,2026-06-06,9
+BDG-091-B01,BDG-091,1,first_stage,1,individual,2x0,False,side_b_1,Mofio,B,True,False,win,False,True,False,2026-06-06,9
+BDG-091-B02,BDG-091,2,first_stage,1,individual,2x0,False,side_a_1,Marola,A,True,False,win,False,True,False,2026-06-06,9
+BDG-091-B02,BDG-091,2,first_stage,1,individual,2x0,False,side_b_1,BL,B,False,True,loss,False,False,False,2026-06-06,9
+BDG-091-B03,BDG-091,3,first_stage,1,individual,2x1,False,side_a_1,Drax,A,True,False,win,False,False,True,2026-06-06,9
+BDG-091-B03,BDG-091,3,first_stage,1,individual,2x1,False,side_b_1,Jeizon,B,False,True,loss,False,False,False,2026-06-06,9
+BDG-091-B04,BDG-091,4,first_stage,1,individual,2x1,False,side_a_1,Jovem RC,A,True,False,win,False,False,True,2026-06-06,9
+BDG-091-B04,BDG-091,4,first_stage,1,individual,2x1,False,side_b_1,Shock,B,False,True,loss,False,False,False,2026-06-06,9
+BDG-091-B05,BDG-091,5,first_stage,1,individual,2x1,False,side_a_1,Shogun,A,True,False,win,False,False,True,2026-06-06,9
+BDG-091-B05,BDG-091,5,first_stage,1,individual,2x1,False,side_b_1,PRD,B,False,True,loss,False,False,False,2026-06-06,9
+BDG-091-B06,BDG-091,6,first_stage,1,individual,2x1,False,side_a_1,Yamazaki,A,True,False,win,False,False,True,2026-06-06,9
+BDG-091-B06,BDG-091,6,first_stage,1,individual,2x1,False,side_b_1,Tempestade,B,False,True,loss,False,False,False,2026-06-06,9
+BDG-091-B07,BDG-091,7,first_stage,1,individual,2x1,False,side_a_1,Nandinho,A,True,False,win,False,False,True,2026-06-06,9
+BDG-091-B07,BDG-091,7,first_stage,1,individual,2x1,False,side_b_1,Drope,B,False,True,loss,False,False,False,2026-06-06,9
+BDG-091-B08,BDG-091,8,first_stage,1,individual,2x1,False,side_a_1,Anajo,A,True,False,win,False,False,True,2026-06-06,9
+BDG-091-B08,BDG-091,8,first_stage,1,individual,2x1,False,side_b_1,Freelype,B,False,True,loss,False,False,False,2026-06-06,9
+BDG-091-B09,BDG-091,9,second_stage,2,individual,2x0,False,side_a_1,Yamazaki,A,True,False,win,False,True,False,2026-06-06,9
+BDG-091-B09,BDG-091,9,second_stage,2,individual,2x0,False,side_b_1,Shogun,B,False,True,loss,False,False,False,2026-06-06,9
+BDG-091-B10,BDG-091,10,second_stage,2,individual,2x1,False,side_a_1,Nandinho,A,True,False,win,False,False,True,2026-06-06,9
+BDG-091-B10,BDG-091,10,second_stage,2,individual,2x1,False,side_b_1,Anajo,B,False,True,loss,False,False,False,2026-06-06,9
+BDG-091-B11,BDG-091,11,second_stage,2,individual,2x0,False,side_a_1,Marola,A,True,False,win,False,True,False,2026-06-06,9
+BDG-091-B11,BDG-091,11,second_stage,2,individual,2x0,False,side_b_1,Mofio,B,False,True,loss,False,False,False,2026-06-06,9
+BDG-091-B12,BDG-091,12,second_stage,2,individual,2x1,False,side_a_1,Drax,A,True,False,win,False,False,True,2026-06-06,9
+BDG-091-B12,BDG-091,12,second_stage,2,individual,2x1,False,side_b_1,Jovem RC,B,False,True,loss,False,False,False,2026-06-06,9
+BDG-091-B13,BDG-091,13,semifinal,3,individual,2x0,False,side_a_1,Drax,A,True,False,win,False,True,False,2026-06-06,9
+BDG-091-B13,BDG-091,13,semifinal,3,individual,2x0,False,side_b_1,Marola,B,False,True,loss,False,False,False,2026-06-06,9
+BDG-091-B14,BDG-091,14,semifinal,3,individual,2x0,False,side_a_1,Yamazaki,A,False,True,loss,False,False,False,2026-06-06,9
+BDG-091-B14,BDG-091,14,semifinal,3,individual,2x0,False,side_b_1,Nandinho,B,True,False,win,False,True,False,2026-06-06,9
+BDG-091-B15,BDG-091,15,final,4,individual,2x1,True,side_a_1,Drax,A,True,False,win,True,False,True,2026-06-06,9
+BDG-091-B15,BDG-091,15,final,4,individual,2x1,True,side_b_1,Nandinho,B,False,True,loss,False,False,False,2026-06-06,9
+BDG-092-B01,BDG-092,1,first_stage,1,individual,2x1,False,side_a_1,Yamazaki,A,True,False,win,False,False,True,2026-07-04,10
+BDG-092-B01,BDG-092,1,first_stage,1,individual,2x1,False,side_b_1,Shogun,B,False,True,loss,False,False,False,2026-07-04,10
+BDG-092-B02,BDG-092,2,first_stage,1,individual,2x0,False,side_a_1,Anajo,A,True,False,win,False,True,False,2026-07-04,10
+BDG-092-B02,BDG-092,2,first_stage,1,individual,2x0,False,side_b_1,Jeizon,B,False,True,loss,False,False,False,2026-07-04,10
+BDG-092-B03,BDG-092,3,first_stage,1,individual,2x1,False,side_a_1,Vitu,A,True,False,win,False,False,True,2026-07-04,10
+BDG-092-B03,BDG-092,3,first_stage,1,individual,2x1,False,side_b_1,Sallomão,B,False,True,loss,False,False,False,2026-07-04,10
+BDG-092-B04,BDG-092,4,first_stage,1,individual,2x1,False,side_a_1,PRD,A,True,False,win,False,False,True,2026-07-04,10
+BDG-092-B04,BDG-092,4,first_stage,1,individual,2x1,False,side_b_1,BL,B,False,True,loss,False,False,False,2026-07-04,10
+BDG-092-B05,BDG-092,5,second_stage,2,individual,2x1,False,side_a_1,Vitu,A,False,True,loss,False,False,False,2026-07-04,10
+BDG-092-B05,BDG-092,5,second_stage,2,individual,2x1,False,side_b_1,Jovem RC,B,True,False,win,False,False,True,2026-07-04,10
+BDG-092-B06,BDG-092,6,second_stage,2,individual,2x1,False,side_a_1,Yamazaki,A,False,True,loss,False,False,False,2026-07-04,10
+BDG-092-B06,BDG-092,6,second_stage,2,individual,2x1,False,side_b_1,Drax,B,True,False,win,False,False,True,2026-07-04,10
+BDG-092-B07,BDG-092,7,second_stage,2,individual,2x1,False,side_a_1,Anajo,A,False,True,loss,False,False,False,2026-07-04,10
+BDG-092-B07,BDG-092,7,second_stage,2,individual,2x1,False,side_b_1,Nandinho,B,True,False,win,False,False,True,2026-07-04,10
+BDG-092-B08,BDG-092,8,second_stage,2,individual,2x0,False,side_a_1,PRD,A,False,True,loss,False,False,False,2026-07-04,10
+BDG-092-B08,BDG-092,8,second_stage,2,individual,2x0,False,side_b_1,Edi Cloto,B,True,False,win,False,True,False,2026-07-04,10
+BDG-092-B09,BDG-092,9,semifinal,3,individual,2x1,False,side_a_1,Drax,A,True,False,win,False,False,True,2026-07-04,10
+BDG-092-B09,BDG-092,9,semifinal,3,individual,2x1,False,side_b_1,Jovem RC,B,False,True,loss,False,False,False,2026-07-04,10
+BDG-092-B10,BDG-092,10,semifinal,3,individual,2x1,False,side_a_1,Nandinho,A,False,True,loss,False,False,False,2026-07-04,10
+BDG-092-B10,BDG-092,10,semifinal,3,individual,2x1,False,side_b_1,Edi Cloto,B,True,False,win,False,False,True,2026-07-04,10
+BDG-092-B11,BDG-092,11,final,4,individual,2x0,True,side_a_1,Drax,A,True,False,win,True,True,False,2026-07-04,10
+BDG-092-B11,BDG-092,11,final,4,individual,2x0,True,side_b_1,Edi Cloto,B,False,True,loss,False,False,False,2026-07-04,10
+BDG-093-B01,BDG-093,1,first_stage,1,individual,2x1,False,side_a_1,Coelhão,A,True,False,win,False,False,True,2026-07-18,11
+BDG-093-B01,BDG-093,1,first_stage,1,individual,2x1,False,side_b_1,Gohan,B,False,True,loss,False,False,False,2026-07-18,11
+BDG-093-B02,BDG-093,2,first_stage,1,individual,2x0,False,side_a_1,PRD,A,False,True,loss,False,False,False,2026-07-18,11
+BDG-093-B02,BDG-093,2,first_stage,1,individual,2x0,False,side_b_1,Purga,B,True,False,win,False,True,False,2026-07-18,11
+BDG-093-B03,BDG-093,3,first_stage,1,individual,,False,side_b_1,Jotaka,B,False,True,loss,False,False,False,2026-07-18,11
+BDG-093-B04,BDG-093,4,first_stage,1,individual,2x0,False,side_a_1,BO,A,False,True,loss,False,False,False,2026-07-18,11
+BDG-093-B04,BDG-093,4,first_stage,1,individual,2x0,False,side_b_1,Ribeiro,B,True,False,win,False,True,False,2026-07-18,11
+BDG-093-B05,BDG-093,5,first_stage,1,individual,2x1,False,side_a_1,Yamazaki,A,True,False,win,False,False,True,2026-07-18,11
+BDG-093-B05,BDG-093,5,first_stage,1,individual,2x1,False,side_b_1,Amaterasu,B,False,True,loss,False,False,False,2026-07-18,11
+BDG-093-B06,BDG-093,6,first_stage,1,individual,2x0,False,side_a_1,Drax,A,True,False,win,False,True,False,2026-07-18,11
+BDG-093-B06,BDG-093,6,first_stage,1,individual,2x0,False,side_b_1,Kadu,B,False,True,loss,False,False,False,2026-07-18,11
+BDG-093-B07,BDG-093,7,first_stage,1,individual,2x0,False,side_a_1,Pajé,A,False,True,loss,False,False,False,2026-07-18,11
+BDG-093-B07,BDG-093,7,first_stage,1,individual,2x0,False,side_b_1,Tedy,B,True,False,win,False,True,False,2026-07-18,11
+BDG-093-B08,BDG-093,8,first_stage,1,individual,2x1,False,side_a_1,Jovem RC,A,False,True,loss,False,False,False,2026-07-18,11
+BDG-093-B08,BDG-093,8,first_stage,1,individual,2x1,False,side_b_1,Dedeh,B,True,False,win,False,False,True,2026-07-18,11
+BDG-093-B09,BDG-093,9,second_stage,2,individual,2x1,False,side_a_1,Coelhão,A,True,False,win,False,False,True,2026-07-18,11
+BDG-093-B09,BDG-093,9,second_stage,2,individual,2x1,False,side_b_1,Drax,B,False,True,loss,False,False,False,2026-07-18,11
+BDG-093-B10,BDG-093,10,second_stage,2,individual,2x1,False,side_a_1,Tedy,A,True,False,win,False,False,True,2026-07-18,11
+BDG-093-B10,BDG-093,10,second_stage,2,individual,2x1,False,side_b_1,Purga,B,False,True,loss,False,False,False,2026-07-18,11
+BDG-093-B11,BDG-093,11,second_stage,2,individual,2x1,False,side_a_1,Jovem RC,A,False,True,loss,False,False,False,2026-07-18,11
+BDG-093-B11,BDG-093,11,second_stage,2,individual,2x1,False,side_b_1,Dedeh,B,True,False,win,False,False,True,2026-07-18,11
+BDG-093-B12,BDG-093,12,second_stage,2,individual,2x0,False,side_a_1,Yamazaki,A,True,False,win,False,True,False,2026-07-18,11
+BDG-093-B12,BDG-093,12,second_stage,2,individual,2x0,False,side_b_1,Ribeiro,B,False,True,loss,False,False,False,2026-07-18,11
+BDG-093-B13,BDG-093,13,semifinal,3,individual,2x0,False,side_a_1,Dedeh,A,False,True,loss,False,False,False,2026-07-18,11
+BDG-093-B13,BDG-093,13,semifinal,3,individual,2x0,False,side_b_1,Yamazaki,B,True,False,win,False,True,False,2026-07-18,11
+BDG-093-B14,BDG-093,14,semifinal,3,individual,2x1,False,side_a_1,Tedy,A,False,True,loss,False,False,False,2026-07-18,11
+BDG-093-B14,BDG-093,14,semifinal,3,individual,2x1,False,side_b_1,Coelhão,B,True,False,win,False,False,True,2026-07-18,11
+BDG-093-B15,BDG-093,15,final,4,individual,2x1,True,side_a_1,Yamazaki,A,True,False,win,True,False,True,2026-07-18,11
+BDG-093-B15,BDG-093,15,final,4,individual,2x1,True,side_b_1,Coelhão,B,False,True,loss,False,False,False,2026-07-18,11
+BDG-094-B01,BDG-094,1,first_stage,1,duo,2x0,False,side_a_1,Moreno,A,True,False,win,False,True,False,2026-08-01,12
+BDG-094-B01,BDG-094,1,first_stage,1,duo,2x0,False,side_a_2,Spinelli,A,True,False,win,False,True,False,2026-08-01,12
+BDG-094-B01,BDG-094,1,first_stage,1,duo,2x0,False,side_b_1,BL,B,False,True,loss,False,False,False,2026-08-01,12
+BDG-094-B01,BDG-094,1,first_stage,1,duo,2x0,False,side_b_2,Acai,B,False,True,loss,False,False,False,2026-08-01,12
+BDG-094-B02,BDG-094,2,first_stage,1,duo,2x0,False,side_a_1,Dedeh,A,True,False,win,False,True,False,2026-08-01,12
+BDG-094-B02,BDG-094,2,first_stage,1,duo,2x0,False,side_a_2,Hogue,A,True,False,win,False,True,False,2026-08-01,12
+BDG-094-B02,BDG-094,2,first_stage,1,duo,2x0,False,side_b_1,BO,B,False,True,loss,False,False,False,2026-08-01,12
+BDG-094-B02,BDG-094,2,first_stage,1,duo,2x0,False,side_b_2,Jeizon,B,False,True,loss,False,False,False,2026-08-01,12
+BDG-094-B03,BDG-094,3,first_stage,1,duo,2x1,False,side_a_1,Koda,A,True,False,win,False,False,True,2026-08-01,12
+BDG-094-B03,BDG-094,3,first_stage,1,duo,2x1,False,side_a_2,Anajo,A,True,False,win,False,False,True,2026-08-01,12
+BDG-094-B03,BDG-094,3,first_stage,1,duo,2x1,False,side_b_1,Yudi,B,False,True,loss,False,False,False,2026-08-01,12
+BDG-094-B03,BDG-094,3,first_stage,1,duo,2x1,False,side_b_2,Saga,B,False,True,loss,False,False,False,2026-08-01,12
+BDG-094-B04,BDG-094,4,first_stage,1,duo,2x0,False,side_a_1,Yamazaki,A,True,False,win,False,True,False,2026-08-01,12
+BDG-094-B04,BDG-094,4,first_stage,1,duo,2x0,False,side_a_2,Nandinho,A,True,False,win,False,True,False,2026-08-01,12
+BDG-094-B04,BDG-094,4,first_stage,1,duo,2x0,False,side_b_1,PRD,B,False,True,loss,False,False,False,2026-08-01,12
+BDG-094-B04,BDG-094,4,first_stage,1,duo,2x0,False,side_b_2,Sallomão,B,False,True,loss,False,False,False,2026-08-01,12
+BDG-094-B05,BDG-094,5,second_stage,2,duo,2x1,False,side_a_1,Lety,A,True,False,win,False,False,True,2026-08-01,12
+BDG-094-B05,BDG-094,5,second_stage,2,duo,2x1,False,side_a_2,Tempestade,A,True,False,win,False,False,True,2026-08-01,12
+BDG-094-B05,BDG-094,5,second_stage,2,duo,2x1,False,side_b_1,Moreno,B,False,True,loss,False,False,False,2026-08-01,12
+BDG-094-B05,BDG-094,5,second_stage,2,duo,2x1,False,side_b_2,Spinelli,B,False,True,loss,False,False,False,2026-08-01,12
+BDG-094-B06,BDG-094,6,second_stage,2,duo,2x1,False,side_a_1,Koda,A,False,True,loss,False,False,False,2026-08-01,12
+BDG-094-B06,BDG-094,6,second_stage,2,duo,2x1,False,side_a_2,Anajo,A,False,True,loss,False,False,False,2026-08-01,12
+BDG-094-B06,BDG-094,6,second_stage,2,duo,2x1,False,side_b_1,Jotaka,B,True,False,win,False,False,True,2026-08-01,12
+BDG-094-B06,BDG-094,6,second_stage,2,duo,2x1,False,side_b_2,Onze,B,True,False,win,False,False,True,2026-08-01,12
+BDG-094-B07,BDG-094,7,second_stage,2,duo,2x1,False,side_a_1,Dedeh,A,False,True,loss,False,False,False,2026-08-01,12
+BDG-094-B07,BDG-094,7,second_stage,2,duo,2x1,False,side_a_2,Hogue,A,False,True,loss,False,False,False,2026-08-01,12
+BDG-094-B07,BDG-094,7,second_stage,2,duo,2x1,False,side_b_1,Drax,B,True,False,win,False,False,True,2026-08-01,12
+BDG-094-B07,BDG-094,7,second_stage,2,duo,2x1,False,side_b_2,Jovem RC,B,True,False,win,False,False,True,2026-08-01,12
+BDG-094-B08,BDG-094,8,second_stage,2,duo,2x1,False,side_a_1,Yamazaki,A,True,False,win,False,False,True,2026-08-01,12
+BDG-094-B08,BDG-094,8,second_stage,2,duo,2x1,False,side_a_2,Nandinho,A,True,False,win,False,False,True,2026-08-01,12
+BDG-094-B08,BDG-094,8,second_stage,2,duo,2x1,False,side_b_1,Dith,B,False,True,loss,False,False,False,2026-08-01,12
+BDG-094-B08,BDG-094,8,second_stage,2,duo,2x1,False,side_b_2,Kim,B,False,True,loss,False,False,False,2026-08-01,12
+BDG-094-B09,BDG-094,9,semifinal,3,duo,2x1,False,side_a_1,Lety,A,False,True,loss,False,False,False,2026-08-01,12
+BDG-094-B09,BDG-094,9,semifinal,3,duo,2x1,False,side_a_2,Tempestade,A,False,True,loss,False,False,False,2026-08-01,12
+BDG-094-B09,BDG-094,9,semifinal,3,duo,2x1,False,side_b_1,Jotaka,B,True,False,win,False,False,True,2026-08-01,12
+BDG-094-B09,BDG-094,9,semifinal,3,duo,2x1,False,side_b_2,Onze,B,True,False,win,False,False,True,2026-08-01,12
+BDG-094-B10,BDG-094,10,semifinal,3,duo,2x1,False,side_a_1,Yamazaki,A,False,True,loss,False,False,False,2026-08-01,12
+BDG-094-B10,BDG-094,10,semifinal,3,duo,2x1,False,side_a_2,Nandinho,A,False,True,loss,False,False,False,2026-08-01,12
+BDG-094-B10,BDG-094,10,semifinal,3,duo,2x1,False,side_b_1,Drax,B,True,False,win,False,False,True,2026-08-01,12
+BDG-094-B10,BDG-094,10,semifinal,3,duo,2x1,False,side_b_2,Jovem RC,B,True,False,win,False,False,True,2026-08-01,12
+BDG-094-B11,BDG-094,11,final,4,duo,2x0,True,side_a_1,Jotaka,A,False,True,loss,False,False,False,2026-08-01,12
+BDG-094-B11,BDG-094,11,final,4,duo,2x0,True,side_a_2,Onze,A,False,True,loss,False,False,False,2026-08-01,12
+BDG-094-B11,BDG-094,11,final,4,duo,2x0,True,side_b_1,Drax,B,True,False,win,True,True,False,2026-08-01,12
+BDG-094-B11,BDG-094,11,final,4,duo,2x0,True,side_b_2,Jovem RC,B,True,False,win,True,True,False,2026-08-01,12
+BDG-095-B01,BDG-095,1,first_stage,1,individual,2x0,False,side_a_1,PRD,A,False,True,loss,False,False,False,2026-09-04,13
+BDG-095-B01,BDG-095,1,first_stage,1,individual,2x0,False,side_b_1,Nandinho,B,True,False,win,False,True,False,2026-09-04,13
+BDG-095-B02,BDG-095,2,first_stage,1,individual,2x1,False,side_a_1,Yamazaki,A,True,False,win,False,False,True,2026-09-04,13
+BDG-095-B02,BDG-095,2,first_stage,1,individual,2x1,False,side_b_1,Saga,B,False,True,loss,False,False,False,2026-09-04,13
+BDG-095-B03,BDG-095,3,first_stage,1,individual,2x0,False,side_a_1,BL,A,False,True,loss,False,False,False,2026-09-04,13
+BDG-095-B03,BDG-095,3,first_stage,1,individual,2x0,False,side_b_1,Anajo,B,True,False,win,False,True,False,2026-09-04,13
+BDG-095-B04,BDG-095,4,first_stage,1,individual,2x0,False,side_a_1,Galego,A,False,True,loss,False,False,False,2026-09-04,13
+BDG-095-B04,BDG-095,4,first_stage,1,individual,2x0,False,side_b_1,BO,B,True,False,win,False,True,False,2026-09-04,13
+BDG-095-B05,BDG-095,5,first_stage,1,individual,2x0,False,side_a_1,Tempestade,A,True,False,win,False,True,False,2026-09-04,13
+BDG-095-B06,BDG-095,6,first_stage,1,individual,2x1,False,side_a_1,Drax,A,True,False,win,False,False,True,2026-09-04,13
+BDG-095-B06,BDG-095,6,first_stage,1,individual,2x1,False,side_b_1,Jovem RC,B,False,True,loss,False,False,False,2026-09-04,13
+BDG-095-B07,BDG-095,7,first_stage,1,individual,2x1,False,side_a_1,Willa,A,True,False,win,False,False,True,2026-09-04,13
+BDG-095-B07,BDG-095,7,first_stage,1,individual,2x1,False,side_b_1,Back,B,False,True,loss,False,False,False,2026-09-04,13
+BDG-095-B08,BDG-095,8,first_stage,1,individual,2x0,False,side_a_1,Ton,A,True,False,win,False,True,False,2026-09-04,13
+BDG-095-B08,BDG-095,8,first_stage,1,individual,2x0,False,side_b_1,Tavi,B,False,True,loss,False,False,False,2026-09-04,13
+BDG-095-B09,BDG-095,9,second_stage,2,individual,2x0,False,side_a_1,Nandinho,A,True,False,win,False,True,False,2026-09-04,13
+BDG-095-B09,BDG-095,9,second_stage,2,individual,2x0,False,side_b_1,Yamazaki,B,False,True,loss,False,False,False,2026-09-04,13
+BDG-095-B10,BDG-095,10,second_stage,2,individual,2x0,False,side_a_1,Anajo,A,True,False,win,False,True,False,2026-09-04,13
+BDG-095-B10,BDG-095,10,second_stage,2,individual,2x0,False,side_b_1,BO,B,False,True,loss,False,False,False,2026-09-04,13
+BDG-095-B11,BDG-095,11,second_stage,2,individual,2x0,False,side_a_1,Tempestade,A,False,True,loss,False,False,False,2026-09-04,13
+BDG-095-B11,BDG-095,11,second_stage,2,individual,2x0,False,side_b_1,Drax,B,True,False,win,False,True,False,2026-09-04,13
+BDG-095-B12,BDG-095,12,second_stage,2,individual,2x0,False,side_a_1,Willa,A,True,False,win,False,True,False,2026-09-04,13
+BDG-095-B12,BDG-095,12,second_stage,2,individual,2x0,False,side_b_1,Ton,B,False,True,loss,False,False,False,2026-09-04,13
+BDG-095-B13,BDG-095,13,semifinal,3,individual,2x1,False,side_a_1,Nandinho,A,True,False,win,False,False,True,2026-09-04,13
+BDG-095-B13,BDG-095,13,semifinal,3,individual,2x1,False,side_b_1,Anajo,B,False,True,loss,False,False,False,2026-09-04,13
+BDG-095-B14,BDG-095,14,semifinal,3,individual,2x0,False,side_a_1,Drax,A,True,False,win,False,True,False,2026-09-04,13
+BDG-095-B14,BDG-095,14,semifinal,3,individual,2x0,False,side_b_1,Willa,B,False,True,loss,False,False,False,2026-09-04,13
+BDG-095-B15,BDG-095,15,final,4,individual,2x1,True,side_a_1,Drax,A,True,False,win,True,False,True,2026-09-04,13
+BDG-095-B15,BDG-095,15,final,4,individual,2x1,True,side_b_1,Nandinho,B,False,True,loss,False,False,False,2026-09-04,13
+BDG-096-B01,BDG-096,1,first_stage,1,individual,2x1,False,side_a_1,Jovem RC,A,False,True,loss,False,False,False,2026-09-12,14
+BDG-096-B01,BDG-096,1,first_stage,1,individual,2x1,False,side_b_1,WZ,B,True,False,win,False,False,True,2026-09-12,14
+BDG-096-B02,BDG-096,2,first_stage,1,individual,2x0,False,side_a_1,Pajeh,A,False,True,loss,False,False,False,2026-09-12,14
+BDG-096-B02,BDG-096,2,first_stage,1,individual,2x0,False,side_b_1,Drax,B,True,False,win,False,True,False,2026-09-12,14
+BDG-096-B03,BDG-096,3,first_stage,1,individual,2x0,False,side_a_1,Nandinho,A,True,False,win,False,True,False,2026-09-12,14
+BDG-096-B03,BDG-096,3,first_stage,1,individual,2x0,False,side_b_1,Willa,B,False,True,loss,False,False,False,2026-09-12,14
+BDG-096-B04,BDG-096,4,first_stage,1,individual,2x0,False,side_a_1,RT,A,True,False,win,False,True,False,2026-09-12,14
+BDG-096-B04,BDG-096,4,first_stage,1,individual,2x0,False,side_b_1,BO,B,False,True,loss,False,False,False,2026-09-12,14
+BDG-096-B05,BDG-096,5,semifinal,3,individual,2x0,False,side_a_1,WZ,A,False,True,loss,False,False,False,2026-09-12,14
+BDG-096-B05,BDG-096,5,semifinal,3,individual,2x0,False,side_b_1,Drax,B,True,False,win,False,True,False,2026-09-12,14
+BDG-096-B06,BDG-096,6,semifinal,3,individual,2x0,False,side_a_1,Nandinho,A,True,False,win,False,True,False,2026-09-12,14
+BDG-096-B06,BDG-096,6,semifinal,3,individual,2x0,False,side_b_1,RT,B,False,True,loss,False,False,False,2026-09-12,14
+BDG-096-B07,BDG-096,7,final,4,individual,2x1,True,side_a_1,Nandinho,A,False,True,loss,False,False,False,2026-09-12,14
+BDG-096-B07,BDG-096,7,final,4,individual,2x1,True,side_b_1,Drax,B,True,False,win,True,False,True,2026-09-12,14
+BDG-097-B01,BDG-097,1,first_stage,1,individual,2x0,False,side_a_1,Acai,A,True,False,win,False,True,False,2026-09-19,15
+BDG-097-B01,BDG-097,1,first_stage,1,individual,2x0,False,side_b_1,Jovem RC,B,False,True,loss,False,False,False,2026-09-19,15
+BDG-097-B02,BDG-097,2,first_stage,1,individual,2x0,False,side_a_1,Alefree,A,True,False,win,False,True,False,2026-09-19,15
+BDG-097-B02,BDG-097,2,first_stage,1,individual,2x0,False,side_b_1,Yamazaki,B,False,True,loss,False,False,False,2026-09-19,15
+BDG-097-B03,BDG-097,3,first_stage,1,individual,2x0,False,side_a_1,Sallomão,A,True,False,win,False,True,False,2026-09-19,15
+BDG-097-B03,BDG-097,3,first_stage,1,individual,2x0,False,side_b_1,Willa,B,False,True,loss,False,False,False,2026-09-19,15
+BDG-097-B04,BDG-097,4,first_stage,1,individual,2x0,False,side_a_1,Nandinho,A,True,False,win,False,True,False,2026-09-19,15
+BDG-097-B04,BDG-097,4,first_stage,1,individual,2x0,False,side_b_1,Jotaka,B,False,True,loss,False,False,False,2026-09-19,15
+BDG-097-B05,BDG-097,5,first_stage,1,individual,2x0,False,side_a_1,BO,A,False,True,loss,False,False,False,2026-09-19,15
+BDG-097-B05,BDG-097,5,first_stage,1,individual,2x0,False,side_b_1,Galego,B,True,False,win,False,True,False,2026-09-19,15
+BDG-097-B06,BDG-097,6,first_stage,1,individual,2x0,False,side_a_1,WZ,A,True,False,win,False,True,False,2026-09-19,15
+BDG-097-B06,BDG-097,6,first_stage,1,individual,2x0,False,side_b_1,Jeizon,B,False,True,loss,False,False,False,2026-09-19,15
+BDG-097-B07,BDG-097,7,first_stage,1,individual,2x0,False,side_a_1,Spinelli,A,True,False,win,False,True,False,2026-09-19,15
+BDG-097-B07,BDG-097,7,first_stage,1,individual,2x0,False,side_b_1,Anajo,B,False,True,loss,False,False,False,2026-09-19,15
+BDG-097-B08,BDG-097,8,first_stage,1,individual,2x1,False,side_a_1,Ton,A,True,False,win,False,False,True,2026-09-19,15
+BDG-097-B08,BDG-097,8,first_stage,1,individual,2x1,False,side_b_1,Drax,B,False,True,loss,False,False,False,2026-09-19,15
+BDG-097-B09,BDG-097,9,second_stage,2,individual,2x0,False,side_a_1,WZ,A,True,False,win,False,True,False,2026-09-19,15
+BDG-097-B09,BDG-097,9,second_stage,2,individual,2x0,False,side_b_1,Galego,B,False,True,loss,False,False,False,2026-09-19,15
+BDG-097-B10,BDG-097,10,second_stage,2,individual,2x0,False,side_a_1,Ton,A,True,False,win,False,True,False,2026-09-19,15
+BDG-097-B10,BDG-097,10,second_stage,2,individual,2x0,False,side_b_1,Acai,B,False,True,loss,False,False,False,2026-09-19,15
+BDG-097-B11,BDG-097,11,second_stage,2,individual,2x1,False,side_a_1,Nandinho,A,False,True,loss,False,False,False,2026-09-19,15
+BDG-097-B11,BDG-097,11,second_stage,2,individual,2x1,False,side_b_1,Sallomão,B,True,False,win,False,False,True,2026-09-19,15
+BDG-097-B12,BDG-097,12,second_stage,2,individual,2x0,False,side_a_1,Alefree,A,False,True,loss,False,False,False,2026-09-19,15
+BDG-097-B12,BDG-097,12,second_stage,2,individual,2x0,False,side_b_1,Spinelli,B,True,False,win,False,True,False,2026-09-19,15
+BDG-097-B13,BDG-097,13,semifinal,3,individual,2x1,False,side_a_1,Ton,A,True,False,win,False,False,True,2026-09-19,15
+BDG-097-B13,BDG-097,13,semifinal,3,individual,2x1,False,side_b_1,WZ,B,False,True,loss,False,False,False,2026-09-19,15
+BDG-097-B14,BDG-097,14,semifinal,3,individual,2x0,False,side_a_1,Spinelli,A,True,False,win,False,True,False,2026-09-19,15
+BDG-097-B14,BDG-097,14,semifinal,3,individual,2x0,False,side_b_1,Sallomão,B,False,True,loss,False,False,False,2026-09-19,15
+BDG-097-B15,BDG-097,15,final,4,individual,2x1,True,side_a_1,Ton,A,False,True,loss,False,False,False,2026-09-19,15
+BDG-097-B15,BDG-097,15,final,4,individual,2x1,True,side_b_1,Spinelli,B,True,False,win,True,False,True,2026-09-19,15
+BDG-098-B01,BDG-098,1,first_stage,1,individual,2x0,False,side_a_1,BL,A,False,True,loss,False,False,False,2026-10-17,16
+BDG-098-B01,BDG-098,1,first_stage,1,individual,2x0,False,side_b_1,WZ,B,True,False,win,False,True,False,2026-10-17,16
+BDG-098-B02,BDG-098,2,first_stage,1,individual,2x0,False,side_a_1,Kyne,A,True,False,win,False,True,False,2026-10-17,16
+BDG-098-B02,BDG-098,2,first_stage,1,individual,2x0,False,side_b_1,Willa,B,False,True,loss,False,False,False,2026-10-17,16
+BDG-098-B03,BDG-098,3,first_stage,1,individual,2x0,False,side_a_1,Jeizon,A,False,True,loss,False,False,False,2026-10-17,16
+BDG-098-B03,BDG-098,3,first_stage,1,individual,2x0,False,side_b_1,Buda,B,True,False,win,False,True,False,2026-10-17,16
+BDG-098-B04,BDG-098,4,second_stage,2,individual,2x0,False,side_a_1,Acai,A,False,True,loss,False,False,False,2026-10-17,16
+BDG-098-B04,BDG-098,4,second_stage,2,individual,2x0,False,side_b_1,Drax,B,True,False,win,False,True,False,2026-10-17,16
+BDG-098-B05,BDG-098,5,second_stage,2,individual,2x0,False,side_a_1,Nandinho,A,False,True,loss,False,False,False,2026-10-17,16
+BDG-098-B05,BDG-098,5,second_stage,2,individual,2x0,False,side_b_1,WZ,B,True,False,win,False,True,False,2026-10-17,16
+BDG-098-B06,BDG-098,6,second_stage,2,individual,2x0,False,side_a_1,Buda,A,False,True,loss,False,False,False,2026-10-17,16
+BDG-098-B06,BDG-098,6,second_stage,2,individual,2x0,False,side_b_1,Kyne,B,True,False,win,False,True,False,2026-10-17,16
+BDG-098-B07,BDG-098,7,second_stage,2,individual,2x1,False,side_a_1,Ton,A,True,False,win,False,False,True,2026-10-17,16
+BDG-098-B07,BDG-098,7,second_stage,2,individual,2x1,False,side_b_1,Jovem RC,B,False,True,loss,False,False,False,2026-10-17,16
+BDG-098-B08,BDG-098,8,semifinal,3,individual,2x0,False,side_a_1,Kyne,A,False,True,loss,False,False,False,2026-10-17,16
+BDG-098-B08,BDG-098,8,semifinal,3,individual,2x0,False,side_b_1,Drax,B,True,False,win,False,True,False,2026-10-17,16
+BDG-098-B09,BDG-098,9,semifinal,3,individual,2x1,False,side_a_1,Ton,A,True,False,win,False,False,True,2026-10-17,16
+BDG-098-B09,BDG-098,9,semifinal,3,individual,2x1,False,side_b_1,WZ,B,False,True,loss,False,False,False,2026-10-17,16
+BDG-098-B10,BDG-098,10,final,4,individual,2x0,True,side_a_1,Drax,A,True,False,win,True,True,False,2026-10-17,16
+BDG-098-B10,BDG-098,10,final,4,individual,2x0,True,side_b_1,Ton,B,False,True,loss,False,False,False,2026-10-17,16
+BDG-099-B01,BDG-099,1,first_stage,1,individual,2x1,False,side_a_1,Jovem RC,A,True,False,win,False,False,True,2026-10-31,17
+BDG-099-B01,BDG-099,1,first_stage,1,individual,2x1,False,side_b_1,Acai,B,False,True,loss,False,False,False,2026-10-31,17
+BDG-099-B02,BDG-099,2,first_stage,1,individual,2x0,False,side_a_1,WZ,A,True,False,win,False,True,False,2026-10-31,17
+BDG-099-B02,BDG-099,2,first_stage,1,individual,2x0,False,side_b_1,Nandinho,B,False,True,loss,False,False,False,2026-10-31,17
+BDG-099-B03,BDG-099,3,first_stage,1,individual,2x0,False,side_a_1,Gohan,A,False,True,loss,False,False,False,2026-10-31,17
+BDG-099-B03,BDG-099,3,first_stage,1,individual,2x0,False,side_b_1,Drax,B,True,False,win,False,True,False,2026-10-31,17
+BDG-099-B04,BDG-099,4,first_stage,1,individual,2x1,False,side_a_1,BL,A,False,True,loss,False,False,False,2026-10-31,17
+BDG-099-B04,BDG-099,4,first_stage,1,individual,2x1,False,side_b_1,PRD,B,True,False,win,False,False,True,2026-10-31,17
+BDG-099-B05,BDG-099,5,semifinal,3,individual,2x1,False,side_a_1,Jovem RC,A,False,True,loss,False,False,False,2026-10-31,17
+BDG-099-B05,BDG-099,5,semifinal,3,individual,2x1,False,side_b_1,Drax,B,True,False,win,False,False,True,2026-10-31,17
+BDG-099-B06,BDG-099,6,semifinal,3,individual,2x0,False,side_a_1,WZ,A,True,False,win,False,True,False,2026-10-31,17
+BDG-099-B06,BDG-099,6,semifinal,3,individual,2x0,False,side_b_1,PRD,B,False,True,loss,False,False,False,2026-10-31,17
+BDG-099-B07,BDG-099,7,final,4,individual,2x1,True,side_a_1,WZ,A,False,True,loss,False,False,False,2026-10-31,17
+BDG-099-B07,BDG-099,7,final,4,individual,2x1,True,side_b_1,Drax,B,True,False,win,True,False,True,2026-10-31,17
+BDG-100-B01,BDG-100,1,first_stage,1,individual,2x0,False,side_a_1,CK,A,True,False,win,False,True,False,2026-12-05,18
+BDG-100-B01,BDG-100,1,first_stage,1,individual,2x0,False,side_b_1,Acai,B,False,True,loss,False,False,False,2026-12-05,18
+BDG-100-B02,BDG-100,2,first_stage,1,individual,2x0,False,side_a_1,Cauã,A,False,True,loss,False,False,False,2026-12-05,18
+BDG-100-B02,BDG-100,2,first_stage,1,individual,2x0,False,side_b_1,PRD,B,True,False,win,False,True,False,2026-12-05,18
+BDG-100-B03,BDG-100,3,first_stage,1,individual,2x0,False,side_a_1,Yamazaki,A,True,False,win,False,True,False,2026-12-05,18
+BDG-100-B03,BDG-100,3,first_stage,1,individual,2x0,False,side_b_1,BL,B,False,True,loss,False,False,False,2026-12-05,18
+BDG-100-B04,BDG-100,4,first_stage,1,individual,2x0,False,side_a_1,BO,A,False,True,loss,False,False,False,2026-12-05,18
+BDG-100-B04,BDG-100,4,first_stage,1,individual,2x0,False,side_b_1,Merssil,B,True,False,win,False,True,False,2026-12-05,18
+BDG-100-B05,BDG-100,5,second_stage,2,individual,2x0,False,side_a_1,CK,A,False,True,loss,False,False,False,2026-12-05,18
+BDG-100-B05,BDG-100,5,second_stage,2,individual,2x0,False,side_b_1,Drax,B,True,False,win,False,True,False,2026-12-05,18
+BDG-100-B06,BDG-100,6,second_stage,2,individual,2x0,False,side_a_1,PRD,A,False,True,loss,False,False,False,2026-12-05,18
+BDG-100-B06,BDG-100,6,second_stage,2,individual,2x0,False,side_b_1,Nandinho,B,True,False,win,False,True,False,2026-12-05,18
+BDG-100-B07,BDG-100,7,second_stage,2,individual,2x1,False,side_a_1,Yamazaki,A,True,False,win,False,False,True,2026-12-05,18
+BDG-100-B07,BDG-100,7,second_stage,2,individual,2x1,False,side_b_1,WZ,B,False,True,loss,False,False,False,2026-12-05,18
+BDG-100-B08,BDG-100,8,second_stage,2,individual,2x0,False,side_a_1,Jovem RC,A,True,False,win,False,True,False,2026-12-05,18
+BDG-100-B08,BDG-100,8,second_stage,2,individual,2x0,False,side_b_1,Merssil,B,False,True,loss,False,False,False,2026-12-05,18
+BDG-100-B09,BDG-100,9,semifinal,3,individual,2x1,False,side_a_1,Nandinho,A,True,False,win,False,False,True,2026-12-05,18
+BDG-100-B09,BDG-100,9,semifinal,3,individual,2x1,False,side_b_1,Drax,B,False,True,loss,False,False,False,2026-12-05,18
+BDG-100-B10,BDG-100,10,semifinal,3,individual,2x1,False,side_a_1,Yamazaki,A,True,False,win,False,False,True,2026-12-05,18
+BDG-100-B10,BDG-100,10,semifinal,3,individual,2x1,False,side_b_1,Jovem RC,B,False,True,loss,False,False,False,2026-12-05,18
+BDG-100-B11,BDG-100,11,final,4,individual,2x0,True,side_a_1,Yamazaki,A,False,True,loss,False,False,False,2026-12-05,18
+BDG-100-B11,BDG-100,11,final,4,individual,2x0,True,side_b_1,Nandinho,B,True,False,win,True,True,False,2026-12-05,18
+BDG-8-ANOS-B01,BDG-8-ANOS,1,first_stage,1,trio,2x1,False,side_a_1,Clio,A,True,False,win,False,False,True,2026-12-12,19
+BDG-8-ANOS-B01,BDG-8-ANOS,1,first_stage,1,trio,2x1,False,side_a_2,Killua,A,True,False,win,False,False,True,2026-12-12,19
+BDG-8-ANOS-B01,BDG-8-ANOS,1,first_stage,1,trio,2x1,False,side_a_3,Ribeiro,A,True,False,win,False,False,True,2026-12-12,19
+BDG-8-ANOS-B01,BDG-8-ANOS,1,first_stage,1,trio,2x1,False,side_b_1,CK,B,False,True,loss,False,False,False,2026-12-12,19
+BDG-8-ANOS-B01,BDG-8-ANOS,1,first_stage,1,trio,2x1,False,side_b_2,Merssil,B,False,True,loss,False,False,False,2026-12-12,19
+BDG-8-ANOS-B01,BDG-8-ANOS,1,first_stage,1,trio,2x1,False,side_b_3,Olira,B,False,True,loss,False,False,False,2026-12-12,19
+BDG-8-ANOS-B02,BDG-8-ANOS,2,first_stage,1,trio,2x1,False,side_a_1,BL,A,True,False,win,False,False,True,2026-12-12,19
+BDG-8-ANOS-B02,BDG-8-ANOS,2,first_stage,1,trio,2x1,False,side_a_2,Acai,A,True,False,win,False,False,True,2026-12-12,19
+BDG-8-ANOS-B02,BDG-8-ANOS,2,first_stage,1,trio,2x1,False,side_a_3,Gohan,A,True,False,win,False,False,True,2026-12-12,19
+BDG-8-ANOS-B02,BDG-8-ANOS,2,first_stage,1,trio,2x1,False,side_b_1,Soso,B,False,True,loss,False,False,False,2026-12-12,19
+BDG-8-ANOS-B02,BDG-8-ANOS,2,first_stage,1,trio,2x1,False,side_b_2,Tempestade,B,False,True,loss,False,False,False,2026-12-12,19
+BDG-8-ANOS-B02,BDG-8-ANOS,2,first_stage,1,trio,2x1,False,side_b_3,Anajo,B,False,True,loss,False,False,False,2026-12-12,19
+BDG-8-ANOS-B03,BDG-8-ANOS,3,first_stage,1,trio,2x0,False,side_a_1,Hogue,A,True,False,win,False,True,False,2026-12-12,19
+BDG-8-ANOS-B03,BDG-8-ANOS,3,first_stage,1,trio,2x0,False,side_a_2,Dedeh,A,True,False,win,False,True,False,2026-12-12,19
+BDG-8-ANOS-B03,BDG-8-ANOS,3,first_stage,1,trio,2x0,False,side_a_3,Ninja,A,True,False,win,False,True,False,2026-12-12,19
+BDG-8-ANOS-B03,BDG-8-ANOS,3,first_stage,1,trio,2x0,False,side_b_1,Pacheco,B,False,True,loss,False,False,False,2026-12-12,19
+BDG-8-ANOS-B03,BDG-8-ANOS,3,first_stage,1,trio,2x0,False,side_b_2,Pajé,B,False,True,loss,False,False,False,2026-12-12,19
+BDG-8-ANOS-B03,BDG-8-ANOS,3,first_stage,1,trio,2x0,False,side_b_3,Freelype,B,False,True,loss,False,False,False,2026-12-12,19
+BDG-8-ANOS-B04,BDG-8-ANOS,4,first_stage,1,trio,2x0,False,side_a_1,BO,A,False,True,loss,False,False,False,2026-12-12,19
+BDG-8-ANOS-B04,BDG-8-ANOS,4,first_stage,1,trio,2x0,False,side_a_2,PRD,A,False,True,loss,False,False,False,2026-12-12,19
+BDG-8-ANOS-B04,BDG-8-ANOS,4,first_stage,1,trio,2x0,False,side_a_3,Batata,A,False,True,loss,False,False,False,2026-12-12,19
+BDG-8-ANOS-B04,BDG-8-ANOS,4,first_stage,1,trio,2x0,False,side_b_1,Rick,B,True,False,win,False,True,False,2026-12-12,19
+BDG-8-ANOS-B04,BDG-8-ANOS,4,first_stage,1,trio,2x0,False,side_b_2,Koda,B,True,False,win,False,True,False,2026-12-12,19
+BDG-8-ANOS-B04,BDG-8-ANOS,4,first_stage,1,trio,2x0,False,side_b_3,Lety,B,True,False,win,False,True,False,2026-12-12,19
+BDG-8-ANOS-B05,BDG-8-ANOS,5,second_stage,2,trio,3x0,False,side_a_1,Alefree,A,True,False,win,False,False,False,2026-12-12,19
+BDG-8-ANOS-B05,BDG-8-ANOS,5,second_stage,2,trio,3x0,False,side_a_2,Nandinho,A,True,False,win,False,False,False,2026-12-12,19
+BDG-8-ANOS-B05,BDG-8-ANOS,5,second_stage,2,trio,3x0,False,side_a_3,Drax,A,True,False,win,False,False,False,2026-12-12,19
+BDG-8-ANOS-B05,BDG-8-ANOS,5,second_stage,2,trio,3x0,False,side_b_1,Clio,B,False,True,loss,False,False,False,2026-12-12,19
+BDG-8-ANOS-B05,BDG-8-ANOS,5,second_stage,2,trio,3x0,False,side_b_2,Killua,B,False,True,loss,False,False,False,2026-12-12,19
+BDG-8-ANOS-B05,BDG-8-ANOS,5,second_stage,2,trio,3x0,False,side_b_3,Ribeiro,B,False,True,loss,False,False,False,2026-12-12,19
+BDG-8-ANOS-B06,BDG-8-ANOS,6,second_stage,2,trio,3x0,False,side_a_1,Jovem RC,A,True,False,win,False,False,False,2026-12-12,19
+BDG-8-ANOS-B06,BDG-8-ANOS,6,second_stage,2,trio,3x0,False,side_a_2,WZ,A,True,False,win,False,False,False,2026-12-12,19
+BDG-8-ANOS-B06,BDG-8-ANOS,6,second_stage,2,trio,3x0,False,side_a_3,Coelhão,A,True,False,win,False,False,False,2026-12-12,19
+BDG-8-ANOS-B06,BDG-8-ANOS,6,second_stage,2,trio,3x0,False,side_b_1,Gohan,B,False,True,loss,False,False,False,2026-12-12,19
+BDG-8-ANOS-B06,BDG-8-ANOS,6,second_stage,2,trio,3x0,False,side_b_2,Acai,B,False,True,loss,False,False,False,2026-12-12,19
+BDG-8-ANOS-B06,BDG-8-ANOS,6,second_stage,2,trio,3x0,False,side_b_3,BL,B,False,True,loss,False,False,False,2026-12-12,19
+BDG-8-ANOS-B07,BDG-8-ANOS,7,second_stage,2,trio,3x0,False,side_a_1,Killa,A,False,True,loss,False,False,False,2026-12-12,19
+BDG-8-ANOS-B07,BDG-8-ANOS,7,second_stage,2,trio,3x0,False,side_a_2,ALT,A,False,True,loss,False,False,False,2026-12-12,19
+BDG-8-ANOS-B07,BDG-8-ANOS,7,second_stage,2,trio,3x0,False,side_a_3,Spinelli,A,False,True,loss,False,False,False,2026-12-12,19
+BDG-8-ANOS-B07,BDG-8-ANOS,7,second_stage,2,trio,3x0,False,side_b_1,Hogue,B,True,False,win,False,False,False,2026-12-12,19
+BDG-8-ANOS-B07,BDG-8-ANOS,7,second_stage,2,trio,3x0,False,side_b_2,Ninja,B,True,False,win,False,False,False,2026-12-12,19
+BDG-8-ANOS-B07,BDG-8-ANOS,7,second_stage,2,trio,3x0,False,side_b_3,Dedeh,B,True,False,win,False,False,False,2026-12-12,19
+BDG-8-ANOS-B08,BDG-8-ANOS,8,second_stage,2,trio,3x1,False,side_a_1,Moreno,A,False,True,loss,False,False,False,2026-12-12,19
+BDG-8-ANOS-B08,BDG-8-ANOS,8,second_stage,2,trio,3x1,False,side_a_2,Yamazaki,A,False,True,loss,False,False,False,2026-12-12,19
+BDG-8-ANOS-B08,BDG-8-ANOS,8,second_stage,2,trio,3x1,False,side_a_3,Willa,A,False,True,loss,False,False,False,2026-12-12,19
+BDG-8-ANOS-B08,BDG-8-ANOS,8,second_stage,2,trio,3x1,False,side_b_1,Rick,B,True,False,win,False,False,False,2026-12-12,19
+BDG-8-ANOS-B08,BDG-8-ANOS,8,second_stage,2,trio,3x1,False,side_b_2,Lety,B,True,False,win,False,False,False,2026-12-12,19
+BDG-8-ANOS-B08,BDG-8-ANOS,8,second_stage,2,trio,3x1,False,side_b_3,Koda,B,True,False,win,False,False,False,2026-12-12,19
+BDG-8-ANOS-B09,BDG-8-ANOS,9,semifinal,3,trio,3x1,False,side_a_1,Drax,A,False,True,loss,False,False,False,2026-12-12,19
+BDG-8-ANOS-B09,BDG-8-ANOS,9,semifinal,3,trio,3x1,False,side_a_2,Alefree,A,False,True,loss,False,False,False,2026-12-12,19
+BDG-8-ANOS-B09,BDG-8-ANOS,9,semifinal,3,trio,3x1,False,side_a_3,Nandinho,A,False,True,loss,False,False,False,2026-12-12,19
+BDG-8-ANOS-B09,BDG-8-ANOS,9,semifinal,3,trio,3x1,False,side_b_1,WZ,B,True,False,win,False,False,False,2026-12-12,19
+BDG-8-ANOS-B09,BDG-8-ANOS,9,semifinal,3,trio,3x1,False,side_b_2,Coelhão,B,True,False,win,False,False,False,2026-12-12,19
+BDG-8-ANOS-B09,BDG-8-ANOS,9,semifinal,3,trio,3x1,False,side_b_3,Jovem RC,B,True,False,win,False,False,False,2026-12-12,19
+BDG-8-ANOS-B10,BDG-8-ANOS,10,semifinal,3,trio,3x0,False,side_a_1,Rick,A,False,True,loss,False,False,False,2026-12-12,19
+BDG-8-ANOS-B10,BDG-8-ANOS,10,semifinal,3,trio,3x0,False,side_a_2,Lety,A,False,True,loss,False,False,False,2026-12-12,19
+BDG-8-ANOS-B10,BDG-8-ANOS,10,semifinal,3,trio,3x0,False,side_a_3,Koda,A,False,True,loss,False,False,False,2026-12-12,19
+BDG-8-ANOS-B10,BDG-8-ANOS,10,semifinal,3,trio,3x0,False,side_b_1,Dedeh,B,True,False,win,False,False,False,2026-12-12,19
+BDG-8-ANOS-B10,BDG-8-ANOS,10,semifinal,3,trio,3x0,False,side_b_2,Hogue,B,True,False,win,False,False,False,2026-12-12,19
+BDG-8-ANOS-B10,BDG-8-ANOS,10,semifinal,3,trio,3x0,False,side_b_3,Ninja,B,True,False,win,False,False,False,2026-12-12,19
+BDG-8-ANOS-B11,BDG-8-ANOS,11,final,4,trio,3x1,True,side_a_1,Dedeh,A,True,False,win,True,False,False,2026-12-12,19
+BDG-8-ANOS-B11,BDG-8-ANOS,11,final,4,trio,3x1,True,side_a_2,Hogue,A,True,False,win,True,False,False,2026-12-12,19
+BDG-8-ANOS-B11,BDG-8-ANOS,11,final,4,trio,3x1,True,side_a_3,Ninja,A,True,False,win,True,False,False,2026-12-12,19
+BDG-8-ANOS-B11,BDG-8-ANOS,11,final,4,trio,3x1,True,side_b_1,Jovem RC,B,False,True,loss,False,False,False,2026-12-12,19
+BDG-8-ANOS-B11,BDG-8-ANOS,11,final,4,trio,3x1,True,side_b_2,WZ,B,False,True,loss,False,False,False,2026-12-12,19
+BDG-8-ANOS-B11,BDG-8-ANOS,11,final,4,trio,3x1,True,side_b_3,Coelhão,B,False,True,loss,False,False,False,2026-12-12,19

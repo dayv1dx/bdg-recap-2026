@@ -1,0 +1,20 @@
+event_number,season,event_date,category,description,event_id,modality,event_order
+83,2026,2026-01-16,special,SELETIVA COPA NORDESTE DE MCS,BDG-083,individual,1
+84,2026,2026-02-28,regular,,BDG-084,individual,2
+85,2026,2026-03-14,regular,,BDG-085,individual,3
+86,2026,2026-03-27,regular,,BDG-086,individual,4
+87,2026,2026-04-11,regular,,BDG-087,individual,5
+88,2026,2026-04-25,special,Seletiva do Brota,BDG-088,individual,6
+89,2026,2026-05-09,regular,Edição de duplas,BDG-089,duo,7
+90,2026,2026-05-23,regular,,BDG-090,individual,8
+91,2026,2026-06-06,regular,,BDG-091,individual,9
+92,2026,2026-07-04,regular,Final do Ranking 2026.1,BDG-092,individual,10
+93,2026,2026-07-18,special,SELETIVA ESTADUAL,BDG-093,individual,11
+94,2026,2026-08-01,regular,Edição de duplas,BDG-094,duo,12
+95,2026,2026-09-04,regular,,BDG-095,individual,13
+96,2026,2026-09-12,regular,,BDG-096,individual,14
+97,2026,2026-09-19,regular,,BDG-097,individual,15
+98,2026,2026-10-17,regular,,BDG-098,individual,16
+99,2026,2026-10-31,regular,Halloween da Grade,BDG-099,individual,17
+100,2026,2026-12-05,regular,Final do Ranking 2026.2,BDG-100,individual,18
+,2026,2026-12-12,special,BDG 8 ANOS,BDG-8-ANOS,trio,19

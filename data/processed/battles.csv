@@ -1,0 +1,214 @@
+event_reference,stage,side_a_1,side_a_2,side_a_3,side_b_1,side_b_2,side_b_3,winner,score,event_id,source_row,battle_number,battle_id,rounds_winner,rounds_loser,total_rounds,rounds_a,rounds_b,stage_order,side_a_size,side_b_size,is_complete_matchup,team_size,modality,is_final,is_twolala,is_2x1,best_of
+83,first_stage,Pajé,,,Jeizon,,,A,2x0,BDG-083,2,1,BDG-083-B01,2,0,2,2,0,1,1,1,True,1,individual,False,True,False,3
+83,first_stage,Jason,,,Anajo,,,A,2x0,BDG-083,3,2,BDG-083-B02,2,0,2,2,0,1,1,1,True,1,individual,False,True,False,3
+83,first_stage,Purga,,,Kenai,,,B,2x1,BDG-083,4,3,BDG-083-B03,2,1,3,1,2,1,1,1,True,1,individual,False,False,True,3
+83,first_stage,Yamazaki,,,Ton,,,B,2x0,BDG-083,5,4,BDG-083-B04,2,0,2,0,2,1,1,1,True,1,individual,False,True,False,3
+83,first_stage,Jovem RC,,,Dedeh,,,A,2x1,BDG-083,6,5,BDG-083-B05,2,1,3,2,1,1,1,1,True,1,individual,False,False,True,3
+83,first_stage,Killa,,,Koda,,,B,2x1,BDG-083,7,6,BDG-083-B06,2,1,3,1,2,1,1,1,True,1,individual,False,False,True,3
+83,first_stage,Drax,,,Moreno,,,A,2x0,BDG-083,8,7,BDG-083-B07,2,0,2,2,0,1,1,1,True,1,individual,False,True,False,3
+83,first_stage,Nandinho,,,Lety,,,A,2x1,BDG-083,9,8,BDG-083-B08,2,1,3,2,1,1,1,1,True,1,individual,False,False,True,3
+83,second_stage,Pajé,,,Jason,,,B,2x0,BDG-083,10,9,BDG-083-B09,2,0,2,0,2,2,1,1,True,1,individual,False,True,False,3
+83,second_stage,Ton,,,Kenai,,,A,2x1,BDG-083,11,10,BDG-083-B10,2,1,3,2,1,2,1,1,True,1,individual,False,False,True,3
+83,second_stage,Jovem RC,,,Koda,,,B,2x0,BDG-083,12,11,BDG-083-B11,2,0,2,0,2,2,1,1,True,1,individual,False,True,False,3
+83,second_stage,Drax,,,Nandinho,,,A,2x1,BDG-083,13,12,BDG-083-B12,2,1,3,2,1,2,1,1,True,1,individual,False,False,True,3
+83,semifinal,Ton,,,Jason,,,B,2x1,BDG-083,14,13,BDG-083-B13,2,1,3,1,2,3,1,1,True,1,individual,False,False,True,3
+83,semifinal,Drax,,,Koda,,,A,2x1,BDG-083,15,14,BDG-083-B14,2,1,3,2,1,3,1,1,True,1,individual,False,False,True,3
+83,final,Jason,,,Drax,,,A,2x0,BDG-083,16,15,BDG-083-B15,2,0,2,2,0,4,1,1,True,1,individual,True,True,False,3
+84,first_stage,Pajé,,,Yamazaki,,,A,2x0,BDG-084,17,1,BDG-084-B01,2,0,2,2,0,1,1,1,True,1,individual,False,True,False,3
+84,first_stage,Jovem RC,,,Anajo,,,A,2x0,BDG-084,18,2,BDG-084-B02,2,0,2,2,0,1,1,1,True,1,individual,False,True,False,3
+84,first_stage,Freelype,,,2N do 18,,,A,2x1,BDG-084,19,3,BDG-084-B03,2,1,3,2,1,1,1,1,True,1,individual,False,False,True,3
+84,first_stage,Edi Cloto,,,Jeizon,,,A,2x0,BDG-084,20,4,BDG-084-B04,2,0,2,2,0,1,1,1,True,1,individual,False,True,False,3
+84,semifinal,Pajé,,,Jovem RC,,,B,2x0,BDG-084,21,5,BDG-084-B05,2,0,2,0,2,3,1,1,True,1,individual,False,True,False,3
+84,semifinal,Edi Cloto,,,Freelype,,,A,2x0,BDG-084,22,6,BDG-084-B06,2,0,2,2,0,3,1,1,True,1,individual,False,True,False,3
+84,final,Edi Cloto,,,Jovem RC,,,A,2x1,BDG-084,23,7,BDG-084-B07,2,1,3,2,1,4,1,1,True,1,individual,True,False,True,3
+85,first_stage,Drax,,,Freelype,,,A,2x1,BDG-085,24,1,BDG-085-B01,2,1,3,2,1,1,1,1,True,1,individual,False,False,True,3
+85,first_stage,Shogun,,,Moreno,,,B,2x0,BDG-085,25,2,BDG-085-B02,2,0,2,0,2,1,1,1,True,1,individual,False,True,False,3
+85,first_stage,Jeizon,,,Sallomão,,,B,2x1,BDG-085,26,3,BDG-085-B03,2,1,3,1,2,1,1,1,True,1,individual,False,False,True,3
+85,first_stage,Nandinho,,,Kyne,,,B,2x1,BDG-085,27,4,BDG-085-B04,2,1,3,1,2,1,1,1,True,1,individual,False,False,True,3
+85,second_stage,Jovem RC,,,Moreno,,,B,2x0,BDG-085,28,5,BDG-085-B05,2,0,2,0,2,2,1,1,True,1,individual,False,True,False,3
+85,second_stage,Yamazaki,,,Drax,,,A,2x1,BDG-085,29,6,BDG-085-B06,2,1,3,2,1,2,1,1,True,1,individual,False,False,True,3
+85,second_stage,Pajé,,,Sallomão,,,B,2x0,BDG-085,30,7,BDG-085-B07,2,0,2,0,2,2,1,1,True,1,individual,False,True,False,3
+85,second_stage,Lety,,,Kyne,,,A,2x0,BDG-085,31,8,BDG-085-B08,2,0,2,2,0,2,1,1,True,1,individual,False,True,False,3
+85,semifinal,Moreno,,,Yamazaki,,,B,2x0,BDG-085,32,9,BDG-085-B09,2,0,2,0,2,3,1,1,True,1,individual,False,True,False,3
+85,semifinal,Lety,,,Sallomão,,,A,2x1,BDG-085,33,10,BDG-085-B10,2,1,3,2,1,3,1,1,True,1,individual,False,False,True,3
+85,final,Lety,,,Yamazaki,,,A,2x0,BDG-085,34,11,BDG-085-B11,2,0,2,2,0,4,1,1,True,1,individual,True,True,False,3
+86,first_stage,Yamazaki,,,Ton,,,A,2x1,BDG-086,35,1,BDG-086-B01,2,1,3,2,1,1,1,1,True,1,individual,False,False,True,3
+86,first_stage,Jeizon,,,Lety,,,B,2x0,BDG-086,36,2,BDG-086-B02,2,0,2,0,2,1,1,1,True,1,individual,False,True,False,3
+86,first_stage,Dedeh,,,Buda,,,A,2x0,BDG-086,37,3,BDG-086-B03,2,0,2,2,0,1,1,1,True,1,individual,False,True,False,3
+86,first_stage,Nandinho,,,PRD,,,A,2x0,BDG-086,38,4,BDG-086-B04,2,0,2,2,0,1,1,1,True,1,individual,False,True,False,3
+86,first_stage,Sallomão,,,Jovem RC,,,B,2x0,BDG-086,39,5,BDG-086-B05,2,0,2,0,2,1,1,1,True,1,individual,False,True,False,3
+86,first_stage,Drax,,,Anajo,,,A,2x1,BDG-086,40,6,BDG-086-B06,2,1,3,2,1,1,1,1,True,1,individual,False,False,True,3
+86,first_stage,Ninja,,,Freelype,,,A,2x0,BDG-086,41,7,BDG-086-B07,2,0,2,2,0,1,1,1,True,1,individual,False,True,False,3
+86,first_stage,Kyne,,,Leozin,,,B,2x0,BDG-086,42,8,BDG-086-B08,2,0,2,0,2,1,1,1,True,1,individual,False,True,False,3
+86,second_stage,Lety,,,Yamazaki,,,A,2x1,BDG-086,43,9,BDG-086-B09,2,1,3,2,1,2,1,1,True,1,individual,False,False,True,3
+86,second_stage,Dedeh,,,Nandinho,,,B,2x1,BDG-086,44,10,BDG-086-B10,2,1,3,1,2,2,1,1,True,1,individual,False,False,True,3
+86,second_stage,Drax,,,Jovem RC,,,A,2x0,BDG-086,45,11,BDG-086-B11,2,0,2,2,0,2,1,1,True,1,individual,False,True,False,3
+86,second_stage,Ninja,,,Leozin,,,A,2x1,BDG-086,46,12,BDG-086-B12,2,1,3,2,1,2,1,1,True,1,individual,False,False,True,3
+86,semifinal,Lety,,,Nandinho,,,A,2x1,BDG-086,47,13,BDG-086-B13,2,1,3,2,1,3,1,1,True,1,individual,False,False,True,3
+86,semifinal,Ninja,,,Drax,,,B,2x1,BDG-086,48,14,BDG-086-B14,2,1,3,1,2,3,1,1,True,1,individual,False,False,True,3
+86,final,Lety,,,Drax,,,B,2x1,BDG-086,49,15,BDG-086-B15,2,1,3,1,2,4,1,1,True,1,individual,True,False,True,3
+87,first_stage,Yamazaki,,,Shogun,,,A,2x0,BDG-087,50,1,BDG-087-B01,2,0,2,2,0,1,1,1,True,1,individual,False,True,False,3
+87,first_stage,Freelype,,,Eazy,,,B,2x1,BDG-087,51,2,BDG-087-B02,2,1,3,1,2,1,1,1,True,1,individual,False,False,True,3
+87,first_stage,Saga,,,Jovem RC,,,A,2x0,BDG-087,52,3,BDG-087-B03,2,0,2,2,0,1,1,1,True,1,individual,False,True,False,3
+87,first_stage,Lety,,,Pajé,,,A,2x0,BDG-087,53,4,BDG-087-B04,2,0,2,2,0,1,1,1,True,1,individual,False,True,False,3
+87,first_stage,Sallomão,,,Edi Cloto,,,B,2x0,BDG-087,54,5,BDG-087-B05,2,0,2,0,2,1,1,1,True,1,individual,False,True,False,3
+87,first_stage,Koda,,,PRD,,,A,2x0,BDG-087,55,6,BDG-087-B06,2,0,2,2,0,1,1,1,True,1,individual,False,True,False,3
+87,first_stage,Jeizon,,,Nandinho,,,B,2x0,BDG-087,56,7,BDG-087-B07,2,0,2,0,2,1,1,1,True,1,individual,False,True,False,3
+87,first_stage,Drax,,,Tempestade,,,A,2x1,BDG-087,57,8,BDG-087-B08,2,1,3,2,1,1,1,1,True,1,individual,False,False,True,3
+87,second_stage,Eazy,,,Yamazaki,,,B,2x1,BDG-087,58,9,BDG-087-B09,2,1,3,1,2,2,1,1,True,1,individual,False,False,True,3
+87,second_stage,Lety,,,Saga,,,B,2x0,BDG-087,59,10,BDG-087-B10,2,0,2,0,2,2,1,1,True,1,individual,False,True,False,3
+87,second_stage,Drax,,,Nandinho,,,B,2x1,BDG-087,60,11,BDG-087-B11,2,1,3,1,2,2,1,1,True,1,individual,False,False,True,3
+87,second_stage,Koda,,,Edi Cloto,,,B,2x1,BDG-087,61,12,BDG-087-B12,2,1,3,1,2,2,1,1,True,1,individual,False,False,True,3
+87,semifinal,Saga,,,Yamazaki,,,A,2x0,BDG-087,62,13,BDG-087-B13,2,0,2,2,0,3,1,1,True,1,individual,False,True,False,3
+87,semifinal,Nandinho,,,Edi Cloto,,,A,2x0,BDG-087,63,14,BDG-087-B14,2,0,2,2,0,3,1,1,True,1,individual,False,True,False,3
+87,final,Saga,,,Nandinho,,,A,2x1,BDG-087,64,15,BDG-087-B15,2,1,3,2,1,4,1,1,True,1,individual,True,False,True,3
+88,first_stage,Yamazaki,,,Shogun,,,A,2x0,BDG-088,65,1,BDG-088-B01,2,0,2,2,0,1,1,1,True,1,individual,False,True,False,3
+88,first_stage,Jeizon,,,Saga,,,B,2x0,BDG-088,66,2,BDG-088-B02,2,0,2,0,2,1,1,1,True,1,individual,False,True,False,3
+88,first_stage,Kyne,,,Pajé,,,A,2x0,BDG-088,67,3,BDG-088-B03,2,0,2,2,0,1,1,1,True,1,individual,False,True,False,3
+88,first_stage,Tempestade,,,Anajo,,,A,2x0,BDG-088,68,4,BDG-088-B04,2,0,2,2,0,1,1,1,True,1,individual,False,True,False,3
+88,second_stage,Drax,,,Yamazaki,,,A,2x0,BDG-088,69,5,BDG-088-B05,2,0,2,2,0,2,1,1,True,1,individual,False,True,False,3
+88,second_stage,Nandinho,,,Saga,,,A,2x0,BDG-088,70,6,BDG-088-B06,2,0,2,2,0,2,1,1,True,1,individual,False,True,False,3
+88,second_stage,Edi Cloto,,,Kyne,,,A,2x1,BDG-088,71,7,BDG-088-B07,2,1,3,2,1,2,1,1,True,1,individual,False,False,True,3
+88,second_stage,Jovem RC,,,Tempestade,,,A,2x0,BDG-088,72,8,BDG-088-B08,2,0,2,2,0,2,1,1,True,1,individual,False,True,False,3
+88,semifinal,Drax,,,Nandinho,,,B,2x1,BDG-088,73,9,BDG-088-B09,2,1,3,1,2,3,1,1,True,1,individual,False,False,True,3
+88,semifinal,Edi Cloto,,,Jovem RC,,,A,2x1,BDG-088,74,10,BDG-088-B10,2,1,3,2,1,3,1,1,True,1,individual,False,False,True,3
+88,final,Nandinho,,,Edi Cloto,,,B,2x1,BDG-088,75,11,BDG-088-B11,2,1,3,1,2,4,1,1,True,1,individual,True,False,True,3
+89,first_stage,Anajo,Edi Cloto,,Drax,Nandinho,,B,2x1,BDG-089,76,1,BDG-089-B01,2,1,3,1,2,1,2,2,True,2,duo,False,False,True,3
+89,semifinal,Jotaka,Rick,,Pajé,Jeizon,,A,2x0,BDG-089,77,2,BDG-089-B02,2,0,2,2,0,3,2,2,True,2,duo,False,True,False,3
+89,semifinal,Yamazaki,Jovem RC,,Drax,Nandinho,,B,2x0,BDG-089,78,3,BDG-089-B03,2,0,2,0,2,3,2,2,True,2,duo,False,True,False,3
+89,final,Jotaka,Rick,,Drax,Nandinho,,B,2x1,BDG-089,79,4,BDG-089-B04,2,1,3,1,2,4,2,2,True,2,duo,True,False,True,3
+90,first_stage,Yamazaki,,,Anajo,,,B,2x0,BDG-090,80,1,BDG-090-B01,2,0,2,0,2,1,1,1,True,1,individual,False,True,False,3
+90,first_stage,Nandinho,,,Jeizon,,,A,2x0,BDG-090,81,2,BDG-090-B02,2,0,2,2,0,1,1,1,True,1,individual,False,True,False,3
+90,first_stage,Edi Cloto,,,Sallomão,,,A,2x0,BDG-090,82,3,BDG-090-B03,2,0,2,2,0,1,1,1,True,1,individual,False,True,False,3
+90,first_stage,Drax,,,Jovem RC,,,B,2x0,BDG-090,83,4,BDG-090-B04,2,0,2,0,2,1,1,1,True,1,individual,False,True,False,3
+90,semifinal,Nandinho,,,Anajo,,,A,2x0,BDG-090,84,5,BDG-090-B05,2,0,2,2,0,3,1,1,True,1,individual,False,True,False,3
+90,semifinal,Edi Cloto,,,Jovem RC,,,B,2x1,BDG-090,85,6,BDG-090-B06,2,1,3,1,2,3,1,1,True,1,individual,False,False,True,3
+90,final,Nandinho,,,Jovem RC,,,A,2x1,BDG-090,86,7,BDG-090-B07,2,1,3,2,1,4,1,1,True,1,individual,True,False,True,3
+91,first_stage,Skol,,,Mofio,,,B,2x0,BDG-091,87,1,BDG-091-B01,2,0,2,0,2,1,1,1,True,1,individual,False,True,False,3
+91,first_stage,Marola,,,BL,,,A,2x0,BDG-091,88,2,BDG-091-B02,2,0,2,2,0,1,1,1,True,1,individual,False,True,False,3
+91,first_stage,Drax,,,Jeizon,,,A,2x1,BDG-091,89,3,BDG-091-B03,2,1,3,2,1,1,1,1,True,1,individual,False,False,True,3
+91,first_stage,Jovem RC,,,Shock,,,A,2x1,BDG-091,90,4,BDG-091-B04,2,1,3,2,1,1,1,1,True,1,individual,False,False,True,3
+91,first_stage,Shogun,,,PRD,,,A,2x1,BDG-091,91,5,BDG-091-B05,2,1,3,2,1,1,1,1,True,1,individual,False,False,True,3
+91,first_stage,Yamazaki,,,Tempestade,,,A,2x1,BDG-091,92,6,BDG-091-B06,2,1,3,2,1,1,1,1,True,1,individual,False,False,True,3
+91,first_stage,Nandinho,,,Drope,,,A,2x1,BDG-091,93,7,BDG-091-B07,2,1,3,2,1,1,1,1,True,1,individual,False,False,True,3
+91,first_stage,Anajo,,,Freelype,,,A,2x1,BDG-091,94,8,BDG-091-B08,2,1,3,2,1,1,1,1,True,1,individual,False,False,True,3
+91,second_stage,Yamazaki,,,Shogun,,,A,2x0,BDG-091,95,9,BDG-091-B09,2,0,2,2,0,2,1,1,True,1,individual,False,True,False,3
+91,second_stage,Nandinho,,,Anajo,,,A,2x1,BDG-091,96,10,BDG-091-B10,2,1,3,2,1,2,1,1,True,1,individual,False,False,True,3
+91,second_stage,Marola,,,Mofio,,,A,2x0,BDG-091,97,11,BDG-091-B11,2,0,2,2,0,2,1,1,True,1,individual,False,True,False,3
+91,second_stage,Drax,,,Jovem RC,,,A,2x1,BDG-091,98,12,BDG-091-B12,2,1,3,2,1,2,1,1,True,1,individual,False,False,True,3
+91,semifinal,Drax,,,Marola,,,A,2x0,BDG-091,99,13,BDG-091-B13,2,0,2,2,0,3,1,1,True,1,individual,False,True,False,3
+91,semifinal,Yamazaki,,,Nandinho,,,B,2x0,BDG-091,100,14,BDG-091-B14,2,0,2,0,2,3,1,1,True,1,individual,False,True,False,3
+91,final,Drax,,,Nandinho,,,A,2x1,BDG-091,101,15,BDG-091-B15,2,1,3,2,1,4,1,1,True,1,individual,True,False,True,3
+92,first_stage,Yamazaki,,,Shogun,,,A,2x1,BDG-092,102,1,BDG-092-B01,2,1,3,2,1,1,1,1,True,1,individual,False,False,True,3
+92,first_stage,Anajo,,,Jeizon,,,A,2x0,BDG-092,103,2,BDG-092-B02,2,0,2,2,0,1,1,1,True,1,individual,False,True,False,3
+92,first_stage,Vitu,,,Sallomão,,,A,2x1,BDG-092,104,3,BDG-092-B03,2,1,3,2,1,1,1,1,True,1,individual,False,False,True,3
+92,first_stage,PRD,,,BL,,,A,2x1,BDG-092,105,4,BDG-092-B04,2,1,3,2,1,1,1,1,True,1,individual,False,False,True,3
+92,second_stage,Vitu,,,Jovem RC,,,B,2x1,BDG-092,106,5,BDG-092-B05,2,1,3,1,2,2,1,1,True,1,individual,False,False,True,3
+92,second_stage,Yamazaki,,,Drax,,,B,2x1,BDG-092,107,6,BDG-092-B06,2,1,3,1,2,2,1,1,True,1,individual,False,False,True,3
+92,second_stage,Anajo,,,Nandinho,,,B,2x1,BDG-092,108,7,BDG-092-B07,2,1,3,1,2,2,1,1,True,1,individual,False,False,True,3
+92,second_stage,PRD,,,Edi Cloto,,,B,2x0,BDG-092,109,8,BDG-092-B08,2,0,2,0,2,2,1,1,True,1,individual,False,True,False,3
+92,semifinal,Drax,,,Jovem RC,,,A,2x1,BDG-092,110,9,BDG-092-B09,2,1,3,2,1,3,1,1,True,1,individual,False,False,True,3
+92,semifinal,Nandinho,,,Edi Cloto,,,B,2x1,BDG-092,111,10,BDG-092-B10,2,1,3,1,2,3,1,1,True,1,individual,False,False,True,3
+92,final,Drax,,,Edi Cloto,,,A,2x0,BDG-092,112,11,BDG-092-B11,2,0,2,2,0,4,1,1,True,1,individual,True,True,False,3
+93,first_stage,Coelhão,,,Gohan,,,A,2x1,BDG-093,113,1,BDG-093-B01,2,1,3,2,1,1,1,1,True,1,individual,False,False,True,3
+93,first_stage,PRD,,,Purga,,,B,2x0,BDG-093,114,2,BDG-093-B02,2,0,2,0,2,1,1,1,True,1,individual,False,True,False,3
+93,first_stage,,,,Jotaka,,,A,,BDG-093,115,3,BDG-093-B03,,,,,,1,0,1,False,1,individual,False,,,3
+93,first_stage,BO,,,Ribeiro,,,B,2x0,BDG-093,116,4,BDG-093-B04,2,0,2,0,2,1,1,1,True,1,individual,False,True,False,3
+93,first_stage,Yamazaki,,,Amaterasu,,,A,2x1,BDG-093,117,5,BDG-093-B05,2,1,3,2,1,1,1,1,True,1,individual,False,False,True,3
+93,first_stage,Drax,,,Kadu,,,A,2x0,BDG-093,118,6,BDG-093-B06,2,0,2,2,0,1,1,1,True,1,individual,False,True,False,3
+93,first_stage,Pajé,,,Tedy,,,B,2x0,BDG-093,119,7,BDG-093-B07,2,0,2,0,2,1,1,1,True,1,individual,False,True,False,3
+93,first_stage,Jovem RC,,,Dedeh,,,B,2x1,BDG-093,120,8,BDG-093-B08,2,1,3,1,2,1,1,1,True,1,individual,False,False,True,3
+93,second_stage,Coelhão,,,Drax,,,A,2x1,BDG-093,121,9,BDG-093-B09,2,1,3,2,1,2,1,1,True,1,individual,False,False,True,3
+93,second_stage,Tedy,,,Purga,,,A,2x1,BDG-093,122,10,BDG-093-B10,2,1,3,2,1,2,1,1,True,1,individual,False,False,True,3
+93,second_stage,Jovem RC,,,Dedeh,,,B,2x1,BDG-093,123,11,BDG-093-B11,2,1,3,1,2,2,1,1,True,1,individual,False,False,True,3
+93,second_stage,Yamazaki,,,Ribeiro,,,A,2x0,BDG-093,124,12,BDG-093-B12,2,0,2,2,0,2,1,1,True,1,individual,False,True,False,3
+93,semifinal,Dedeh,,,Yamazaki,,,B,2x0,BDG-093,125,13,BDG-093-B13,2,0,2,0,2,3,1,1,True,1,individual,False,True,False,3
+93,semifinal,Tedy,,,Coelhão,,,B,2x1,BDG-093,126,14,BDG-093-B14,2,1,3,1,2,3,1,1,True,1,individual,False,False,True,3
+93,final,Yamazaki,,,Coelhão,,,A,2x1,BDG-093,127,15,BDG-093-B15,2,1,3,2,1,4,1,1,True,1,individual,True,False,True,3
+94,first_stage,Moreno,Spinelli,,BL,Acai,,A,2x0,BDG-094,128,1,BDG-094-B01,2,0,2,2,0,1,2,2,True,2,duo,False,True,False,3
+94,first_stage,Dedeh,Hogue,,BO,Jeizon,,A,2x0,BDG-094,129,2,BDG-094-B02,2,0,2,2,0,1,2,2,True,2,duo,False,True,False,3
+94,first_stage,Koda,Anajo,,Yudi,Saga,,A,2x1,BDG-094,130,3,BDG-094-B03,2,1,3,2,1,1,2,2,True,2,duo,False,False,True,3
+94,first_stage,Yamazaki,Nandinho,,PRD,Sallomão,,A,2x0,BDG-094,131,4,BDG-094-B04,2,0,2,2,0,1,2,2,True,2,duo,False,True,False,3
+94,second_stage,Lety,Tempestade,,Moreno,Spinelli,,A,2x1,BDG-094,132,5,BDG-094-B05,2,1,3,2,1,2,2,2,True,2,duo,False,False,True,3
+94,second_stage,Koda,Anajo,,Jotaka,Onze,,B,2x1,BDG-094,133,6,BDG-094-B06,2,1,3,1,2,2,2,2,True,2,duo,False,False,True,3
+94,second_stage,Dedeh,Hogue,,Drax,Jovem RC,,B,2x1,BDG-094,134,7,BDG-094-B07,2,1,3,1,2,2,2,2,True,2,duo,False,False,True,3
+94,second_stage,Yamazaki,Nandinho,,Dith,Kim,,A,2x1,BDG-094,135,8,BDG-094-B08,2,1,3,2,1,2,2,2,True,2,duo,False,False,True,3
+94,semifinal,Lety,Tempestade,,Jotaka,Onze,,B,2x1,BDG-094,136,9,BDG-094-B09,2,1,3,1,2,3,2,2,True,2,duo,False,False,True,3
+94,semifinal,Yamazaki,Nandinho,,Drax,Jovem RC,,B,2x1,BDG-094,137,10,BDG-094-B10,2,1,3,1,2,3,2,2,True,2,duo,False,False,True,3
+94,final,Jotaka,Onze,,Drax,Jovem RC,,B,2x0,BDG-094,138,11,BDG-094-B11,2,0,2,0,2,4,2,2,True,2,duo,True,True,False,3
+95,first_stage,PRD,,,Nandinho,,,B,2x0,BDG-095,139,1,BDG-095-B01,2,0,2,0,2,1,1,1,True,1,individual,False,True,False,3
+95,first_stage,Yamazaki,,,Saga,,,A,2x1,BDG-095,140,2,BDG-095-B02,2,1,3,2,1,1,1,1,True,1,individual,False,False,True,3
+95,first_stage,BL,,,Anajo,,,B,2x0,BDG-095,141,3,BDG-095-B03,2,0,2,0,2,1,1,1,True,1,individual,False,True,False,3
+95,first_stage,Galego,,,BO,,,B,2x0,BDG-095,142,4,BDG-095-B04,2,0,2,0,2,1,1,1,True,1,individual,False,True,False,3
+95,first_stage,Tempestade,,,,,,A,2x0,BDG-095,143,5,BDG-095-B05,2,0,2,2,0,1,1,0,False,1,individual,False,True,False,3
+95,first_stage,Drax,,,Jovem RC,,,A,2x1,BDG-095,144,6,BDG-095-B06,2,1,3,2,1,1,1,1,True,1,individual,False,False,True,3
+95,first_stage,Willa,,,Back,,,A,2x1,BDG-095,145,7,BDG-095-B07,2,1,3,2,1,1,1,1,True,1,individual,False,False,True,3
+95,first_stage,Ton,,,Tavi,,,A,2x0,BDG-095,146,8,BDG-095-B08,2,0,2,2,0,1,1,1,True,1,individual,False,True,False,3
+95,second_stage,Nandinho,,,Yamazaki,,,A,2x0,BDG-095,147,9,BDG-095-B09,2,0,2,2,0,2,1,1,True,1,individual,False,True,False,3
+95,second_stage,Anajo,,,BO,,,A,2x0,BDG-095,148,10,BDG-095-B10,2,0,2,2,0,2,1,1,True,1,individual,False,True,False,3
+95,second_stage,Tempestade,,,Drax,,,B,2x0,BDG-095,149,11,BDG-095-B11,2,0,2,0,2,2,1,1,True,1,individual,False,True,False,3
+95,second_stage,Willa,,,Ton,,,A,2x0,BDG-095,150,12,BDG-095-B12,2,0,2,2,0,2,1,1,True,1,individual,False,True,False,3
+95,semifinal,Nandinho,,,Anajo,,,A,2x1,BDG-095,151,13,BDG-095-B13,2,1,3,2,1,3,1,1,True,1,individual,False,False,True,3
+95,semifinal,Drax,,,Willa,,,A,2x0,BDG-095,152,14,BDG-095-B14,2,0,2,2,0,3,1,1,True,1,individual,False,True,False,3
+95,final,Drax,,,Nandinho,,,A,2x1,BDG-095,153,15,BDG-095-B15,2,1,3,2,1,4,1,1,True,1,individual,True,False,True,3
+96,first_stage,Jovem RC,,,WZ,,,B,2x1,BDG-096,154,1,BDG-096-B01,2,1,3,1,2,1,1,1,True,1,individual,False,False,True,3
+96,first_stage,Pajeh,,,Drax,,,B,2x0,BDG-096,155,2,BDG-096-B02,2,0,2,0,2,1,1,1,True,1,individual,False,True,False,3
+96,first_stage,Nandinho,,,Willa,,,A,2x0,BDG-096,156,3,BDG-096-B03,2,0,2,2,0,1,1,1,True,1,individual,False,True,False,3
+96,first_stage,RT,,,BO,,,A,2x0,BDG-096,157,4,BDG-096-B04,2,0,2,2,0,1,1,1,True,1,individual,False,True,False,3
+96,semifinal,WZ,,,Drax,,,B,2x0,BDG-096,158,5,BDG-096-B05,2,0,2,0,2,3,1,1,True,1,individual,False,True,False,3
+96,semifinal,Nandinho,,,RT,,,A,2x0,BDG-096,159,6,BDG-096-B06,2,0,2,2,0,3,1,1,True,1,individual,False,True,False,3
+96,final,Nandinho,,,Drax,,,B,2x1,BDG-096,160,7,BDG-096-B07,2,1,3,1,2,4,1,1,True,1,individual,True,False,True,3
+97,first_stage,Acai,,,Jovem RC,,,A,2x0,BDG-097,161,1,BDG-097-B01,2,0,2,2,0,1,1,1,True,1,individual,False,True,False,3
+97,first_stage,Alefree,,,Yamazaki,,,A,2x0,BDG-097,162,2,BDG-097-B02,2,0,2,2,0,1,1,1,True,1,individual,False,True,False,3
+97,first_stage,Sallomão,,,Willa,,,A,2x0,BDG-097,163,3,BDG-097-B03,2,0,2,2,0,1,1,1,True,1,individual,False,True,False,3
+97,first_stage,Nandinho,,,Jotaka,,,A,2x0,BDG-097,164,4,BDG-097-B04,2,0,2,2,0,1,1,1,True,1,individual,False,True,False,3
+97,first_stage,BO,,,Galego,,,B,2x0,BDG-097,165,5,BDG-097-B05,2,0,2,0,2,1,1,1,True,1,individual,False,True,False,3
+97,first_stage,WZ,,,Jeizon,,,A,2x0,BDG-097,166,6,BDG-097-B06,2,0,2,2,0,1,1,1,True,1,individual,False,True,False,3
+97,first_stage,Spinelli,,,Anajo,,,A,2x0,BDG-097,167,7,BDG-097-B07,2,0,2,2,0,1,1,1,True,1,individual,False,True,False,3
+97,first_stage,Ton,,,Drax,,,A,2x1,BDG-097,168,8,BDG-097-B08,2,1,3,2,1,1,1,1,True,1,individual,False,False,True,3
+97,second_stage,WZ,,,Galego,,,A,2x0,BDG-097,169,9,BDG-097-B09,2,0,2,2,0,2,1,1,True,1,individual,False,True,False,3
+97,second_stage,Ton,,,Acai,,,A,2x0,BDG-097,170,10,BDG-097-B10,2,0,2,2,0,2,1,1,True,1,individual,False,True,False,3
+97,second_stage,Nandinho,,,Sallomão,,,B,2x1,BDG-097,171,11,BDG-097-B11,2,1,3,1,2,2,1,1,True,1,individual,False,False,True,3
+97,second_stage,Alefree,,,Spinelli,,,B,2x0,BDG-097,172,12,BDG-097-B12,2,0,2,0,2,2,1,1,True,1,individual,False,True,False,3
+97,semifinal,Ton,,,WZ,,,A,2x1,BDG-097,173,13,BDG-097-B13,2,1,3,2,1,3,1,1,True,1,individual,False,False,True,3
+97,semifinal,Spinelli,,,Sallomão,,,A,2x0,BDG-097,174,14,BDG-097-B14,2,0,2,2,0,3,1,1,True,1,individual,False,True,False,3
+97,final,Ton,,,Spinelli,,,B,2x1,BDG-097,175,15,BDG-097-B15,2,1,3,1,2,4,1,1,True,1,individual,True,False,True,3
+98,first_stage,BL,,,WZ,,,B,2x0,BDG-098,176,1,BDG-098-B01,2,0,2,0,2,1,1,1,True,1,individual,False,True,False,3
+98,first_stage,Kyne,,,Willa,,,A,2x0,BDG-098,177,2,BDG-098-B02,2,0,2,2,0,1,1,1,True,1,individual,False,True,False,3
+98,first_stage,Jeizon,,,Buda,,,B,2x0,BDG-098,178,3,BDG-098-B03,2,0,2,0,2,1,1,1,True,1,individual,False,True,False,3
+98,second_stage,Acai,,,Drax,,,B,2x0,BDG-098,179,4,BDG-098-B04,2,0,2,0,2,2,1,1,True,1,individual,False,True,False,3
+98,second_stage,Nandinho,,,WZ,,,B,2x0,BDG-098,180,5,BDG-098-B05,2,0,2,0,2,2,1,1,True,1,individual,False,True,False,3
+98,second_stage,Buda,,,Kyne,,,B,2x0,BDG-098,181,6,BDG-098-B06,2,0,2,0,2,2,1,1,True,1,individual,False,True,False,3
+98,second_stage,Ton,,,Jovem RC,,,A,2x1,BDG-098,182,7,BDG-098-B07,2,1,3,2,1,2,1,1,True,1,individual,False,False,True,3
+98,semifinal,Kyne,,,Drax,,,B,2x0,BDG-098,183,8,BDG-098-B08,2,0,2,0,2,3,1,1,True,1,individual,False,True,False,3
+98,semifinal,Ton,,,WZ,,,A,2x1,BDG-098,184,9,BDG-098-B09,2,1,3,2,1,3,1,1,True,1,individual,False,False,True,3
+98,final,Drax,,,Ton,,,A,2x0,BDG-098,185,10,BDG-098-B10,2,0,2,2,0,4,1,1,True,1,individual,True,True,False,3
+99,first_stage,Jovem RC,,,Acai,,,A,2x1,BDG-099,186,1,BDG-099-B01,2,1,3,2,1,1,1,1,True,1,individual,False,False,True,3
+99,first_stage,WZ,,,Nandinho,,,A,2x0,BDG-099,187,2,BDG-099-B02,2,0,2,2,0,1,1,1,True,1,individual,False,True,False,3
+99,first_stage,Gohan,,,Drax,,,B,2x0,BDG-099,188,3,BDG-099-B03,2,0,2,0,2,1,1,1,True,1,individual,False,True,False,3
+99,first_stage,BL,,,PRD,,,B,2x1,BDG-099,189,4,BDG-099-B04,2,1,3,1,2,1,1,1,True,1,individual,False,False,True,3
+99,semifinal,Jovem RC,,,Drax,,,B,2x1,BDG-099,190,5,BDG-099-B05,2,1,3,1,2,3,1,1,True,1,individual,False,False,True,3
+99,semifinal,WZ,,,PRD,,,A,2x0,BDG-099,191,6,BDG-099-B06,2,0,2,2,0,3,1,1,True,1,individual,False,True,False,3
+99,final,WZ,,,Drax,,,B,2x1,BDG-099,192,7,BDG-099-B07,2,1,3,1,2,4,1,1,True,1,individual,True,False,True,3
+100,first_stage,CK,,,Acai,,,A,2x0,BDG-100,193,1,BDG-100-B01,2,0,2,2,0,1,1,1,True,1,individual,False,True,False,3
+100,first_stage,Cauã,,,PRD,,,B,2x0,BDG-100,194,2,BDG-100-B02,2,0,2,0,2,1,1,1,True,1,individual,False,True,False,3
+100,first_stage,Yamazaki,,,BL,,,A,2x0,BDG-100,195,3,BDG-100-B03,2,0,2,2,0,1,1,1,True,1,individual,False,True,False,3
+100,first_stage,BO,,,Merssil,,,B,2x0,BDG-100,196,4,BDG-100-B04,2,0,2,0,2,1,1,1,True,1,individual,False,True,False,3
+100,second_stage,CK,,,Drax,,,B,2x0,BDG-100,197,5,BDG-100-B05,2,0,2,0,2,2,1,1,True,1,individual,False,True,False,3
+100,second_stage,PRD,,,Nandinho,,,B,2x0,BDG-100,198,6,BDG-100-B06,2,0,2,0,2,2,1,1,True,1,individual,False,True,False,3
+100,second_stage,Yamazaki,,,WZ,,,A,2x1,BDG-100,199,7,BDG-100-B07,2,1,3,2,1,2,1,1,True,1,individual,False,False,True,3
+100,second_stage,Jovem RC,,,Merssil,,,A,2x0,BDG-100,200,8,BDG-100-B08,2,0,2,2,0,2,1,1,True,1,individual,False,True,False,3
+100,semifinal,Nandinho,,,Drax,,,A,2x1,BDG-100,201,9,BDG-100-B09,2,1,3,2,1,3,1,1,True,1,individual,False,False,True,3
+100,semifinal,Yamazaki,,,Jovem RC,,,A,2x1,BDG-100,202,10,BDG-100-B10,2,1,3,2,1,3,1,1,True,1,individual,False,False,True,3
+100,final,Yamazaki,,,Nandinho,,,B,2x0,BDG-100,203,11,BDG-100-B11,2,0,2,0,2,4,1,1,True,1,individual,True,True,False,3
+BDG 8 ANOS,first_stage,Clio,Killua,Ribeiro,CK,Merssil,Olira,A,2x1,BDG-8-ANOS,204,1,BDG-8-ANOS-B01,2,1,3,2,1,1,3,3,True,3,trio,False,False,True,3
+BDG 8 ANOS,first_stage,BL,Acai,Gohan,Soso,Tempestade,Anajo,A,2x1,BDG-8-ANOS,205,2,BDG-8-ANOS-B02,2,1,3,2,1,1,3,3,True,3,trio,False,False,True,3
+BDG 8 ANOS,first_stage,Hogue,Dedeh,Ninja,Pacheco,Pajé,Freelype,A,2x0,BDG-8-ANOS,206,3,BDG-8-ANOS-B03,2,0,2,2,0,1,3,3,True,3,trio,False,True,False,3
+BDG 8 ANOS,first_stage,BO,PRD,Batata,Rick,Koda,Lety,B,2x0,BDG-8-ANOS,207,4,BDG-8-ANOS-B04,2,0,2,0,2,1,3,3,True,3,trio,False,True,False,3
+BDG 8 ANOS,second_stage,Alefree,Nandinho,Drax,Clio,Killua,Ribeiro,A,3x0,BDG-8-ANOS,208,5,BDG-8-ANOS-B05,3,0,3,3,0,2,3,3,True,3,trio,False,False,False,5
+BDG 8 ANOS,second_stage,Jovem RC,WZ,Coelhão,Gohan,Acai,BL,A,3x0,BDG-8-ANOS,209,6,BDG-8-ANOS-B06,3,0,3,3,0,2,3,3,True,3,trio,False,False,False,5
+BDG 8 ANOS,second_stage,Killa,ALT,Spinelli,Hogue,Ninja,Dedeh,B,3x0,BDG-8-ANOS,210,7,BDG-8-ANOS-B07,3,0,3,0,3,2,3,3,True,3,trio,False,False,False,5
+BDG 8 ANOS,second_stage,Moreno,Yamazaki,Willa,Rick,Lety,Koda,B,3x1,BDG-8-ANOS,211,8,BDG-8-ANOS-B08,3,1,4,1,3,2,3,3,True,3,trio,False,False,False,5
+BDG 8 ANOS,semifinal,Drax,Alefree,Nandinho,WZ,Coelhão,Jovem RC,B,3x1,BDG-8-ANOS,212,9,BDG-8-ANOS-B09,3,1,4,1,3,3,3,3,True,3,trio,False,False,False,5
+BDG 8 ANOS,semifinal,Rick,Lety,Koda,Dedeh,Hogue,Ninja,B,3x0,BDG-8-ANOS,213,10,BDG-8-ANOS-B10,3,0,3,0,3,3,3,3,True,3,trio,False,False,False,5
+BDG 8 ANOS,final,Dedeh,Hogue,Ninja,Jovem RC,WZ,Coelhão,A,3x1,BDG-8-ANOS,214,11,BDG-8-ANOS-B11,3,1,4,3,1,4,3,3,True,3,trio,True,False,False,5
